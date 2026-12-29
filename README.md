@@ -29,3 +29,39 @@ para fins de estudo, demonstração técnica e portfólio profissional.
 | Pytest | Testes automatizados |
 | pytest-cov | Cobertura de testes |
 | Ruff | Análise e formatação de código |
+
+
+## Funcionalidades
+
+O Support Analytics permite analisar indicadores operacionais de equipes
+de suporte a partir da importação de arquivos CSV.
+
+### Importação de dados
+
+- Upload de arquivos CSV com dados de chamados.
+- Validação das colunas necessárias.
+- Tratamento de valores ausentes e identificadores duplicados.
+
+### Dashboard
+
+- Visão geral dos chamados.
+- Distribuição por squad e analista.
+- Tempo médio e mediano de primeira resposta.
+- Tempo médio e mediano de resolução.
+- Satisfação do cliente (CSAT).
+- Taxa de avaliação dos chamados resolvidos.
+- Evolução do volume de chamados ao longo do período.
+
+### Filtros
+
+- Período de abertura.
+- Squad.
+- Analista.
+- Cliente.
+
+### Dados de demonstração
+
+O projeto disponibiliza uma amostra com 420 chamados fictícios,
+distribuídos entre diferentes squads, analistas e clientes.
+
+Os dados são utilizados exclusivamente para demonstração e testes.

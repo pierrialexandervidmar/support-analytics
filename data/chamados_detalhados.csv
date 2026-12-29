@@ -1,0 +1,421 @@
+ticket_id,analyst,client,opened_at,first_response_at,resolved_at,first_response_minutes,resolution_minutes,status,category,channel,priority,reviewed,rating,squad
+TKT-0001,Pedro Batista | Suporte Geral,Cliente Lago,2026-10-25T10:45-03:00,2026-10-25T10:47-03:00,2026-10-25T12:19-03:00,2,94,solved,Acesso,email,alta,nao,,Suporte Geral
+TKT-0002,Camila Duarte | Suporte Faturamento,Cliente Horizonte,2026-11-29T04:33-03:00,2026-11-29T04:40-03:00,2026-11-29T06:10-03:00,7,97,solved,Faturamento,email,alta,nao,,Faturamento
+TKT-0003,Gabriela Rocha | Suporte Integração,Cliente Cedro,2026-12-23T16:28-03:00,2026-12-23T16:29-03:00,2026-12-23T18:00-03:00,1,92,solved,Integração,email,normal,sim,bom,Integração
+TKT-0004,Gabriela Rocha | Suporte Integração,Cliente Aurora,2026-10-24T01:01-03:00,2026-10-24T01:16-03:00,2026-10-24T02:54-03:00,15,113,solved,Integração,email,normal,sim,bom,Integração
+TKT-0005,Pedro Batista | Suporte Geral,Cliente Lago,2026-11-13T16:22-03:00,2026-11-13T16:27-03:00,2026-11-13T18:06-03:00,5,104,solved,Permissões,web,normal,nao,,Suporte Geral
+TKT-0006,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-10-31T00:12-03:00,2026-10-31T01:17-03:00,2026-10-31T01:42-03:00,65,90,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0007,Vinícius Ramos | Suporte Transportes,Cliente Aurora,2026-11-27T06:31-03:00,2026-11-27T06:45-03:00,2026-11-27T08:11-03:00,14,100,solved,Transporte,chat,normal,nao,,Transportes
+TKT-0008,Ana Carvalho | Suporte Geral,Cliente Aurora,2026-10-20T23:59-03:00,,,,,open,Relatórios,web,normal,nao,,Suporte Geral
+TKT-0009,Marcos Almeida | Suporte Faturamento,Cliente Aurora,2026-10-23T22:04-03:00,2026-10-23T22:49-03:00,2026-10-24T00:26-03:00,45,142,solved,Faturamento,web,normal,nao,,Faturamento
+TKT-0010,Lucas Ferreira | Suporte Frontend,Cliente Lago,2026-10-29T07:33-03:00,2026-10-29T07:55-03:00,2026-10-29T08:57-03:00,22,84,solved,Frontend,email,normal,sim,bom,Frontend
+TKT-0011,Pedro Batista | Suporte Geral,Cliente Aurora,2026-11-25T12:26-03:00,2026-11-25T12:34-03:00,2026-11-25T14:32-03:00,8,126,solved,Permissões,chat,normal,sim,bom,Suporte Geral
+TKT-0012,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-11-22T00:42-03:00,2026-11-22T00:43-03:00,2026-11-22T01:20-03:00,1,38,solved,Acesso,web,normal,nao,,Suporte Geral
+TKT-0013,Juliana Martins | Suporte Financeiro,Cliente Cedro,2026-10-13T02:32-03:00,2026-10-13T02:38-03:00,2026-10-13T03:54-03:00,6,82,solved,Financeiro,email,normal,sim,bom,Financeiro
+TKT-0014,Beatriz Costa | Suporte Frontend,Cliente Aurora,2026-11-03T07:56-03:00,2026-11-03T07:59-03:00,2026-11-03T09:03-03:00,3,67,solved,Frontend,email,alta,nao,,Frontend
+TKT-0015,Lucas Ferreira | Suporte Frontend,Cliente Lago,2026-12-14T11:01-03:00,2026-12-14T11:17-03:00,2026-12-14T12:34-03:00,16,93,solved,Frontend,email,alta,nao,,Frontend
+TKT-0016,Carolina Melo | Suporte Transportes,Cliente Cedro,2026-12-08T02:10-03:00,2026-12-08T02:14-03:00,2026-12-08T03:48-03:00,4,98,solved,Transporte,chat,normal,nao,,Transportes
+TKT-0017,Felipe Cardoso | Suporte Marketplace,Cliente Serra,2026-12-22T08:41-03:00,2026-12-22T08:44-03:00,2026-12-22T08:59-03:00,3,18,solved,Marketplace,whatsapp,normal,nao,,Marketplace
+TKT-0018,Thiago Azevedo | Suporte Marketplace,Cliente Aurora,2026-12-25T05:17-03:00,2026-12-25T05:27-03:00,2026-12-25T07:05-03:00,10,108,solved,Marketplace,whatsapp,alta,nao,,Marketplace
+TKT-0019,Renata Vieira | Suporte Geral,Cliente Horizonte,2026-10-05T11:48-03:00,2026-10-05T11:59-03:00,2026-10-05T13:18-03:00,11,90,solved,Permissões,whatsapp,alta,sim,bom,Suporte Geral
+TKT-0020,Ana Carvalho | Suporte Geral,Cliente Serra,2026-11-22T15:18-03:00,2026-11-22T15:27-03:00,2026-11-22T16:56-03:00,9,98,solved,Permissões,email,normal,sim,bom,Suporte Geral
+TKT-0021,Pedro Batista | Suporte Geral,Cliente Vale,2026-12-14T20:22-03:00,2026-12-14T20:26-03:00,2026-12-14T21:02-03:00,4,40,solved,Permissões,email,normal,nao,,Suporte Geral
+TKT-0022,Lucas Ferreira | Suporte Frontend,Cliente Lago,2026-11-28T15:31-03:00,2026-11-28T15:33-03:00,2026-11-28T16:29-03:00,2,58,solved,Frontend,web,normal,nao,,Frontend
+TKT-0023,Vinícius Ramos | Suporte Transportes,Cliente Cedro,2026-11-17T12:02-03:00,,,,,open,Transporte,web,normal,nao,,Transportes
+TKT-0024,Ana Carvalho | Suporte Geral,Cliente Cedro,2026-11-17T02:39-03:00,2026-11-17T02:59-03:00,2026-11-17T03:52-03:00,20,73,solved,Acesso,web,normal,sim,ruim,Suporte Geral
+TKT-0025,Gabriela Rocha | Suporte Integração,Cliente Aurora,2026-10-19T19:09-03:00,2026-10-19T19:54-03:00,2026-10-19T21:07-03:00,45,118,solved,Integração,whatsapp,normal,sim,bom,Integração
+TKT-0026,Carolina Melo | Suporte Transportes,Cliente Serra,2026-10-07T08:49-03:00,2026-10-07T09:04-03:00,2026-10-07T09:30-03:00,15,41,solved,Transporte,whatsapp,normal,sim,bom,Transportes
+TKT-0027,Diego Pereira | Suporte Integração,Cliente Lago,2026-11-11T06:33-03:00,2026-11-11T06:35-03:00,2026-11-11T06:59-03:00,2,26,solved,Integração,web,normal,nao,,Integração
+TKT-0028,Pedro Batista | Suporte Geral,Cliente Lago,2026-10-08T05:34-03:00,,,,,open,Acesso,whatsapp,urgente,nao,,Suporte Geral
+TKT-0029,Paula Ribeiro | Suporte Financeiro,Cliente Cedro,2026-10-27T07:01-03:00,2026-10-27T07:13-03:00,2026-10-27T09:14-03:00,12,133,solved,Financeiro,whatsapp,normal,sim,bom,Financeiro
+TKT-0030,Renata Vieira | Suporte Geral,Cliente Aurora,2026-12-02T15:03-03:00,2026-12-02T15:06-03:00,2026-12-02T16:07-03:00,3,64,solved,Permissões,whatsapp,normal,nao,,Suporte Geral
+TKT-0031,Vinícius Ramos | Suporte Transportes,Cliente Cedro,2026-10-07T15:20-03:00,2026-10-07T15:21-03:00,2026-10-07T17:20-03:00,1,120,solved,Transporte,whatsapp,normal,sim,ruim,Transportes
+TKT-0032,Larissa Mendes | Suporte Integração,Cliente Lago,2026-12-19T02:36-03:00,2026-12-19T02:56-03:00,2026-12-19T03:19-03:00,20,43,solved,Integração,chat,normal,sim,bom,Integração
+TKT-0033,Beatriz Costa | Suporte Frontend,Cliente Serra,2026-11-11T03:11-03:00,2026-11-11T03:27-03:00,2026-11-11T04:39-03:00,16,88,solved,Frontend,email,normal,sim,bom,Frontend
+TKT-0034,Thiago Azevedo | Suporte Marketplace,Cliente Lago,2026-10-28T19:42-03:00,2026-10-28T20:00-03:00,2026-10-28T21:22-03:00,18,100,solved,Marketplace,chat,normal,nao,,Marketplace
+TKT-0035,Diego Pereira | Suporte Integração,Cliente Aurora,2026-12-18T09:20-03:00,,,,,open,Integração,whatsapp,normal,nao,,Integração
+TKT-0036,Camila Duarte | Suporte Faturamento,Cliente Serra,2026-11-29T05:33-03:00,2026-11-29T05:38-03:00,,5,,pending,Faturamento,web,normal,nao,,Faturamento
+TKT-0037,Juliana Martins | Suporte Financeiro,Cliente Vale,2026-12-18T18:06-03:00,2026-12-18T18:10-03:00,2026-12-18T18:38-03:00,4,32,solved,Financeiro,chat,normal,nao,,Financeiro
+TKT-0038,Juliana Martins | Suporte Financeiro,Cliente Aurora,2026-11-10T14:23-03:00,2026-11-10T14:47-03:00,2026-11-10T15:53-03:00,24,90,solved,Financeiro,email,normal,sim,bom,Financeiro
+TKT-0039,Renata Vieira | Suporte Geral,Cliente Horizonte,2026-11-05T03:33-03:00,2026-11-05T03:34-03:00,,1,,pending,Relatórios,chat,alta,nao,,Suporte Geral
+TKT-0040,Pedro Batista | Suporte Geral,Cliente Lago,2026-11-18T02:43-03:00,2026-11-18T02:46-03:00,2026-11-18T03:22-03:00,3,39,solved,Acesso,web,normal,sim,bom,Suporte Geral
+TKT-0041,Paula Ribeiro | Suporte Financeiro,Cliente Cedro,2026-10-21T22:44-03:00,2026-10-21T23:29-03:00,2026-10-22T00:41-03:00,45,117,solved,Financeiro,web,urgente,nao,,Financeiro
+TKT-0042,Eduardo Freitas | Suporte Transportes,Cliente Lago,2026-11-14T00:49-03:00,2026-11-14T02:00-03:00,2026-11-14T02:29-03:00,71,100,solved,Transporte,email,normal,nao,,Transportes
+TKT-0043,Thiago Azevedo | Suporte Marketplace,Cliente Vale,2026-12-01T20:44-03:00,2026-12-01T20:46-03:00,2026-12-01T21:34-03:00,2,50,solved,Marketplace,chat,normal,nao,,Marketplace
+TKT-0044,Mariana Lopes | Suporte Marketplace,Cliente Horizonte,2026-11-12T09:58-03:00,2026-11-12T10:17-03:00,,19,,pending,Marketplace,web,alta,nao,,Marketplace
+TKT-0045,Pedro Batista | Suporte Geral,Cliente Aurora,2026-12-12T15:15-03:00,2026-12-12T15:16-03:00,2026-12-12T16:42-03:00,1,87,solved,Acesso,email,normal,sim,bom,Suporte Geral
+TKT-0046,Renata Vieira | Suporte Geral,Cliente Aurora,2026-12-24T15:58-03:00,2026-12-24T17:21-03:00,2026-12-24T18:35-03:00,83,157,solved,Relatórios,chat,normal,nao,,Suporte Geral
+TKT-0047,Diego Pereira | Suporte Integração,Cliente Lago,2026-11-19T21:27-03:00,2026-11-19T21:49-03:00,2026-11-19T22:25-03:00,22,58,solved,Integração,whatsapp,normal,sim,bom,Integração
+TKT-0048,Paula Ribeiro | Suporte Financeiro,Cliente Aurora,2026-12-20T07:37-03:00,2026-12-20T08:31-03:00,2026-12-20T09:17-03:00,54,100,solved,Financeiro,email,alta,sim,bom,Financeiro
+TKT-0049,Marcos Almeida | Suporte Faturamento,Cliente Lago,2026-11-29T19:15-03:00,2026-11-29T20:02-03:00,2026-11-29T21:21-03:00,47,126,solved,Faturamento,web,alta,nao,,Faturamento
+TKT-0050,André Nascimento | Suporte Frontend,Cliente Horizonte,2026-12-07T16:14-03:00,2026-12-07T17:23-03:00,2026-12-07T19:17-03:00,69,183,solved,Frontend,whatsapp,alta,sim,bom,Frontend
+TKT-0051,Ana Carvalho | Suporte Geral,Cliente Vale,2026-10-17T07:15-03:00,2026-10-17T07:24-03:00,2026-10-17T09:18-03:00,9,123,solved,Acesso,web,normal,nao,,Suporte Geral
+TKT-0052,Bruno Teixeira | Suporte Financeiro,Cliente Vale,2026-11-28T08:22-03:00,2026-11-28T09:40-03:00,2026-11-28T11:18-03:00,78,176,solved,Financeiro,email,normal,nao,,Financeiro
+TKT-0053,Larissa Mendes | Suporte Integração,Cliente Aurora,2026-12-24T14:43-03:00,2026-12-24T14:51-03:00,2026-12-24T15:18-03:00,8,35,solved,Integração,chat,normal,sim,bom,Integração
+TKT-0054,Eduardo Freitas | Suporte Transportes,Cliente Lago,2026-11-29T08:00-03:00,2026-11-29T08:06-03:00,2026-11-29T09:12-03:00,6,72,solved,Transporte,email,normal,sim,bom,Transportes
+TKT-0055,Diego Pereira | Suporte Integração,Cliente Vale,2026-11-17T01:21-03:00,2026-11-17T01:38-03:00,2026-11-17T03:03-03:00,17,102,solved,Integração,email,normal,nao,,Integração
+TKT-0056,Gabriela Rocha | Suporte Integração,Cliente Aurora,2026-11-21T05:50-03:00,2026-11-21T05:54-03:00,2026-11-21T07:01-03:00,4,71,solved,Integração,chat,normal,sim,bom,Integração
+TKT-0057,Ana Carvalho | Suporte Geral,Cliente Cedro,2026-12-02T04:42-03:00,2026-12-02T04:46-03:00,2026-12-02T06:18-03:00,4,96,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0058,Beatriz Costa | Suporte Frontend,Cliente Lago,2026-12-10T23:19-03:00,2026-12-10T23:44-03:00,2026-12-11T00:40-03:00,25,81,solved,Frontend,chat,normal,sim,bom,Frontend
+TKT-0059,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-11-28T07:10-03:00,2026-11-28T08:02-03:00,2026-11-28T09:34-03:00,52,144,solved,Relatórios,whatsapp,normal,sim,bom,Suporte Geral
+TKT-0060,Camila Duarte | Suporte Faturamento,Cliente Horizonte,2026-12-01T10:34-03:00,2026-12-01T10:45-03:00,2026-12-01T11:18-03:00,11,44,solved,Faturamento,web,normal,nao,,Faturamento
+TKT-0061,Ana Carvalho | Suporte Geral,Cliente Vale,2026-12-17T17:05-03:00,2026-12-17T17:07-03:00,2026-12-17T18:15-03:00,2,70,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0062,Thiago Azevedo | Suporte Marketplace,Cliente Vale,2026-11-19T12:13-03:00,2026-11-19T13:13-03:00,2026-11-19T14:23-03:00,60,130,solved,Marketplace,chat,alta,nao,,Marketplace
+TKT-0063,Pedro Batista | Suporte Geral,Cliente Aurora,2026-10-19T11:25-03:00,2026-10-19T11:35-03:00,2026-10-19T12:26-03:00,10,61,solved,Permissões,chat,normal,sim,bom,Suporte Geral
+TKT-0064,Felipe Cardoso | Suporte Marketplace,Cliente Cedro,2026-11-09T00:32-03:00,,,,,open,Marketplace,chat,normal,nao,,Marketplace
+TKT-0065,Lucas Ferreira | Suporte Frontend,Cliente Horizonte,2026-12-16T19:54-03:00,2026-12-16T20:05-03:00,2026-12-16T21:32-03:00,11,98,solved,Frontend,email,normal,nao,,Frontend
+TKT-0066,Camila Duarte | Suporte Faturamento,Cliente Serra,2026-12-15T14:16-03:00,2026-12-15T14:24-03:00,2026-12-15T16:15-03:00,8,119,solved,Faturamento,whatsapp,normal,nao,,Faturamento
+TKT-0067,Pedro Batista | Suporte Geral,Cliente Vale,2026-12-03T20:35-03:00,2026-12-03T20:39-03:00,2026-12-03T21:42-03:00,4,67,solved,Acesso,email,alta,nao,,Suporte Geral
+TKT-0068,Camila Duarte | Suporte Faturamento,Cliente Aurora,2026-11-06T09:30-03:00,2026-11-06T10:16-03:00,2026-11-06T11:27-03:00,46,117,solved,Faturamento,whatsapp,alta,nao,,Faturamento
+TKT-0069,Pedro Batista | Suporte Geral,Cliente Lago,2026-10-05T21:45-03:00,2026-10-05T21:48-03:00,2026-10-05T23:22-03:00,3,97,solved,Acesso,email,normal,sim,bom,Suporte Geral
+TKT-0070,Paula Ribeiro | Suporte Financeiro,Cliente Aurora,2026-10-16T13:31-03:00,2026-10-16T13:35-03:00,2026-10-16T14:57-03:00,4,86,solved,Financeiro,whatsapp,normal,sim,bom,Financeiro
+TKT-0071,Larissa Mendes | Suporte Integração,Cliente Horizonte,2026-11-15T15:21-03:00,2026-11-15T15:34-03:00,2026-11-15T16:21-03:00,13,60,solved,Integração,whatsapp,normal,nao,,Integração
+TKT-0072,Felipe Cardoso | Suporte Marketplace,Cliente Serra,2026-10-03T13:57-03:00,2026-10-03T14:01-03:00,,4,,pending,Marketplace,whatsapp,normal,nao,,Marketplace
+TKT-0073,André Nascimento | Suporte Frontend,Cliente Aurora,2026-12-17T07:34-03:00,2026-12-17T07:41-03:00,2026-12-17T09:14-03:00,7,100,solved,Frontend,email,alta,nao,,Frontend
+TKT-0074,Pedro Batista | Suporte Geral,Cliente Horizonte,2026-10-28T11:34-03:00,2026-10-28T11:38-03:00,2026-10-28T13:22-03:00,4,108,solved,Acesso,chat,alta,nao,,Suporte Geral
+TKT-0075,Renata Vieira | Suporte Geral,Cliente Cedro,2026-10-09T23:12-03:00,2026-10-09T23:15-03:00,2026-10-10T01:12-03:00,3,120,solved,Permissões,email,normal,nao,,Suporte Geral
+TKT-0076,Paula Ribeiro | Suporte Financeiro,Cliente Cedro,2026-11-19T16:46-03:00,2026-11-19T17:06-03:00,2026-11-19T18:23-03:00,20,97,solved,Financeiro,web,normal,nao,,Financeiro
+TKT-0077,Vinícius Ramos | Suporte Transportes,Cliente Horizonte,2026-12-21T05:12-03:00,2026-12-21T06:21-03:00,2026-12-21T07:52-03:00,69,160,solved,Transporte,whatsapp,normal,sim,ruim,Transportes
+TKT-0078,Eduardo Freitas | Suporte Transportes,Cliente Cedro,2026-10-11T17:09-03:00,2026-10-11T17:26-03:00,2026-10-11T18:15-03:00,17,66,solved,Transporte,chat,normal,sim,ruim,Transportes
+TKT-0079,Larissa Mendes | Suporte Integração,Cliente Serra,2026-12-01T14:07-03:00,2026-12-01T14:12-03:00,2026-12-01T15:18-03:00,5,71,solved,Integração,chat,normal,sim,bom,Integração
+TKT-0080,Renata Vieira | Suporte Geral,Cliente Horizonte,2026-10-29T02:10-03:00,2026-10-29T02:38-03:00,2026-10-29T04:38-03:00,28,148,solved,Acesso,email,normal,nao,,Suporte Geral
+TKT-0081,Bruno Teixeira | Suporte Financeiro,Cliente Horizonte,2026-12-08T17:54-03:00,2026-12-08T18:12-03:00,2026-12-08T20:13-03:00,18,139,solved,Financeiro,web,normal,sim,bom,Financeiro
+TKT-0082,Eduardo Freitas | Suporte Transportes,Cliente Aurora,2026-10-11T08:00-03:00,2026-10-11T08:04-03:00,2026-10-11T10:01-03:00,4,121,solved,Transporte,web,alta,nao,,Transportes
+TKT-0083,Lucas Ferreira | Suporte Frontend,Cliente Serra,2026-12-01T05:12-03:00,2026-12-01T06:07-03:00,2026-12-01T06:49-03:00,55,97,solved,Frontend,whatsapp,alta,nao,,Frontend
+TKT-0084,Larissa Mendes | Suporte Integração,Cliente Cedro,2026-10-12T22:31-03:00,2026-10-12T22:50-03:00,2026-10-12T23:36-03:00,19,65,solved,Integração,email,normal,sim,ruim,Integração
+TKT-0085,Beatriz Costa | Suporte Frontend,Cliente Vale,2026-10-08T00:57-03:00,2026-10-08T01:11-03:00,2026-10-08T01:49-03:00,14,52,solved,Frontend,chat,normal,sim,bom,Frontend
+TKT-0086,Bruno Teixeira | Suporte Financeiro,Cliente Lago,2026-12-12T04:13-03:00,2026-12-12T04:34-03:00,2026-12-12T06:15-03:00,21,122,solved,Financeiro,email,normal,sim,ruim,Financeiro
+TKT-0087,Rafael Moreira | Suporte Faturamento,Cliente Vale,2026-11-26T02:16-03:00,2026-11-26T02:39-03:00,2026-11-26T04:22-03:00,23,126,solved,Faturamento,chat,normal,nao,,Faturamento
+TKT-0088,Pedro Batista | Suporte Geral,Cliente Vale,2026-11-02T17:48-03:00,2026-11-02T17:54-03:00,2026-11-02T18:57-03:00,6,69,solved,Acesso,web,normal,nao,,Suporte Geral
+TKT-0089,Rafael Moreira | Suporte Faturamento,Cliente Vale,2026-10-11T06:28-03:00,2026-10-11T06:53-03:00,2026-10-11T08:10-03:00,25,102,solved,Faturamento,whatsapp,normal,nao,,Faturamento
+TKT-0090,Paula Ribeiro | Suporte Financeiro,Cliente Horizonte,2026-11-06T08:17-03:00,2026-11-06T08:20-03:00,2026-11-06T08:57-03:00,3,40,solved,Financeiro,email,normal,nao,,Financeiro
+TKT-0091,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-10-31T17:15-03:00,2026-10-31T17:28-03:00,,13,,pending,Acesso,web,normal,nao,,Suporte Geral
+TKT-0092,Gabriela Rocha | Suporte Integração,Cliente Horizonte,2026-12-17T03:35-03:00,2026-12-17T03:56-03:00,,21,,pending,Integração,email,normal,nao,,Integração
+TKT-0093,Diego Pereira | Suporte Integração,Cliente Horizonte,2026-11-05T05:02-03:00,2026-11-05T05:03-03:00,2026-11-05T06:16-03:00,1,74,solved,Integração,whatsapp,normal,nao,,Integração
+TKT-0094,Ana Carvalho | Suporte Geral,Cliente Lago,2026-11-30T14:10-03:00,2026-11-30T14:14-03:00,2026-11-30T15:40-03:00,4,90,solved,Acesso,whatsapp,normal,sim,bom,Suporte Geral
+TKT-0095,Larissa Mendes | Suporte Integração,Cliente Cedro,2026-12-22T21:43-03:00,2026-12-22T21:49-03:00,2026-12-22T22:29-03:00,6,46,solved,Integração,email,normal,nao,,Integração
+TKT-0096,Paula Ribeiro | Suporte Financeiro,Cliente Cedro,2026-11-21T13:31-03:00,2026-11-21T14:38-03:00,2026-11-21T16:13-03:00,67,162,solved,Financeiro,whatsapp,normal,nao,,Financeiro
+TKT-0097,Pedro Batista | Suporte Geral,Cliente Vale,2026-11-11T07:50-03:00,2026-11-11T07:58-03:00,2026-11-11T09:29-03:00,8,99,solved,Permissões,web,normal,sim,bom,Suporte Geral
+TKT-0098,Lucas Ferreira | Suporte Frontend,Cliente Horizonte,2026-11-22T21:22-03:00,2026-11-22T22:21-03:00,,59,,pending,Frontend,chat,normal,nao,,Frontend
+TKT-0099,Ana Carvalho | Suporte Geral,Cliente Vale,2026-10-13T15:47-03:00,2026-10-13T15:52-03:00,2026-10-13T17:11-03:00,5,84,solved,Acesso,whatsapp,alta,nao,,Suporte Geral
+TKT-0100,Pedro Batista | Suporte Geral,Cliente Aurora,2026-10-17T01:33-03:00,2026-10-17T02:08-03:00,2026-10-17T02:18-03:00,35,45,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0101,Diego Pereira | Suporte Integração,Cliente Cedro,2026-10-15T21:40-03:00,2026-10-15T22:04-03:00,2026-10-15T23:18-03:00,24,98,solved,Integração,chat,normal,nao,,Integração
+TKT-0102,Pedro Batista | Suporte Geral,Cliente Lago,2026-10-27T19:25-03:00,2026-10-27T19:36-03:00,2026-10-27T20:54-03:00,11,89,solved,Permissões,email,normal,sim,bom,Suporte Geral
+TKT-0103,Renata Vieira | Suporte Geral,Cliente Vale,2026-10-25T05:48-03:00,2026-10-25T07:09-03:00,2026-10-25T08:42-03:00,81,174,solved,Permissões,email,normal,nao,,Suporte Geral
+TKT-0104,Lucas Ferreira | Suporte Frontend,Cliente Serra,2026-10-02T07:43-03:00,2026-10-02T08:18-03:00,2026-10-02T09:03-03:00,35,80,solved,Frontend,web,normal,nao,,Frontend
+TKT-0105,Rafael Moreira | Suporte Faturamento,Cliente Lago,2026-11-14T13:49-03:00,2026-11-14T14:13-03:00,2026-11-14T15:56-03:00,24,127,solved,Faturamento,chat,alta,sim,bom,Faturamento
+TKT-0106,Diego Pereira | Suporte Integração,Cliente Lago,2026-11-29T01:56-03:00,2026-11-29T02:16-03:00,2026-11-29T04:19-03:00,20,143,solved,Integração,chat,alta,nao,,Integração
+TKT-0107,Renata Vieira | Suporte Geral,Cliente Aurora,2026-11-01T01:32-03:00,2026-11-01T01:41-03:00,2026-11-01T02:08-03:00,9,36,solved,Permissões,web,alta,sim,bom,Suporte Geral
+TKT-0108,Thiago Azevedo | Suporte Marketplace,Cliente Serra,2026-11-21T09:03-03:00,2026-11-21T09:04-03:00,2026-11-21T09:51-03:00,1,48,solved,Marketplace,whatsapp,normal,nao,,Marketplace
+TKT-0109,Vinícius Ramos | Suporte Transportes,Cliente Vale,2026-11-14T18:03-03:00,2026-11-14T19:30-03:00,2026-11-14T20:04-03:00,87,121,solved,Transporte,email,normal,nao,,Transportes
+TKT-0110,Paula Ribeiro | Suporte Financeiro,Cliente Cedro,2026-12-06T01:40-03:00,2026-12-06T01:54-03:00,2026-12-06T03:10-03:00,14,90,solved,Financeiro,web,normal,sim,bom,Financeiro
+TKT-0111,Eduardo Freitas | Suporte Transportes,Cliente Horizonte,2026-11-11T20:28-03:00,2026-11-11T20:36-03:00,2026-11-11T21:47-03:00,8,79,solved,Transporte,web,normal,nao,,Transportes
+TKT-0112,Bruno Teixeira | Suporte Financeiro,Cliente Aurora,2026-10-10T22:52-03:00,2026-10-10T23:14-03:00,2026-10-10T23:54-03:00,22,62,solved,Financeiro,web,alta,nao,,Financeiro
+TKT-0113,Beatriz Costa | Suporte Frontend,Cliente Lago,2026-10-17T21:55-03:00,2026-10-17T22:00-03:00,2026-10-17T22:46-03:00,5,51,solved,Frontend,whatsapp,normal,nao,,Frontend
+TKT-0114,Gabriela Rocha | Suporte Integração,Cliente Serra,2026-11-10T10:42-03:00,,,,,open,Integração,email,normal,nao,,Integração
+TKT-0115,Diego Pereira | Suporte Integração,Cliente Lago,2026-10-30T04:40-03:00,2026-10-30T04:43-03:00,2026-10-30T05:45-03:00,3,65,solved,Integração,email,normal,nao,,Integração
+TKT-0116,Camila Duarte | Suporte Faturamento,Cliente Serra,2026-12-21T21:14-03:00,2026-12-21T21:17-03:00,2026-12-21T22:08-03:00,3,54,solved,Faturamento,chat,alta,nao,,Faturamento
+TKT-0117,Beatriz Costa | Suporte Frontend,Cliente Vale,2026-11-05T20:10-03:00,2026-11-05T20:12-03:00,2026-11-05T20:34-03:00,2,24,solved,Frontend,whatsapp,normal,sim,bom,Frontend
+TKT-0118,Felipe Cardoso | Suporte Marketplace,Cliente Lago,2026-11-27T22:25-03:00,2026-11-27T22:30-03:00,,5,,pending,Marketplace,chat,normal,nao,,Marketplace
+TKT-0119,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-12-15T21:13-03:00,2026-12-15T21:38-03:00,2026-12-15T23:37-03:00,25,144,solved,Relatórios,web,normal,sim,bom,Suporte Geral
+TKT-0120,Marcos Almeida | Suporte Faturamento,Cliente Vale,2026-12-14T18:55-03:00,2026-12-14T19:06-03:00,2026-12-14T19:43-03:00,11,48,solved,Faturamento,email,normal,nao,,Faturamento
+TKT-0121,Paula Ribeiro | Suporte Financeiro,Cliente Cedro,2026-10-13T00:16-03:00,2026-10-13T00:35-03:00,,19,,pending,Financeiro,whatsapp,normal,nao,,Financeiro
+TKT-0122,Juliana Martins | Suporte Financeiro,Cliente Serra,2026-10-15T18:46-03:00,2026-10-15T18:49-03:00,,3,,pending,Financeiro,email,normal,nao,,Financeiro
+TKT-0123,Larissa Mendes | Suporte Integração,Cliente Vale,2026-12-16T20:28-03:00,2026-12-16T20:29-03:00,2026-12-16T22:12-03:00,1,104,solved,Integração,web,normal,nao,,Integração
+TKT-0124,Renata Vieira | Suporte Geral,Cliente Vale,2026-10-01T14:22-03:00,2026-10-01T14:23-03:00,2026-10-01T15:55-03:00,1,93,solved,Acesso,email,normal,sim,ruim,Suporte Geral
+TKT-0125,Rafael Moreira | Suporte Faturamento,Cliente Serra,2026-12-24T07:18-03:00,,,,,open,Faturamento,whatsapp,urgente,nao,,Faturamento
+TKT-0126,Renata Vieira | Suporte Geral,Cliente Horizonte,2026-10-08T18:28-03:00,,,,,open,Permissões,chat,urgente,nao,,Suporte Geral
+TKT-0127,Renata Vieira | Suporte Geral,Cliente Serra,2026-11-27T17:57-03:00,2026-11-27T18:18-03:00,2026-11-27T19:04-03:00,21,67,solved,Acesso,whatsapp,normal,nao,,Suporte Geral
+TKT-0128,Gabriela Rocha | Suporte Integração,Cliente Cedro,2026-11-28T21:29-03:00,2026-11-28T21:40-03:00,2026-11-28T23:06-03:00,11,97,solved,Integração,web,normal,nao,,Integração
+TKT-0129,Ana Carvalho | Suporte Geral,Cliente Cedro,2026-12-13T20:07-03:00,2026-12-13T20:26-03:00,2026-12-13T22:09-03:00,19,122,solved,Relatórios,email,normal,nao,,Suporte Geral
+TKT-0130,Beatriz Costa | Suporte Frontend,Cliente Serra,2026-10-21T07:16-03:00,2026-10-21T07:20-03:00,2026-10-21T07:53-03:00,4,37,solved,Frontend,email,normal,nao,,Frontend
+TKT-0131,Diego Pereira | Suporte Integração,Cliente Horizonte,2026-11-07T10:41-03:00,2026-11-07T10:45-03:00,2026-11-07T12:17-03:00,4,96,solved,Integração,chat,normal,nao,,Integração
+TKT-0132,Gabriela Rocha | Suporte Integração,Cliente Aurora,2026-11-18T19:41-03:00,2026-11-18T19:49-03:00,2026-11-18T21:11-03:00,8,90,solved,Integração,whatsapp,normal,nao,,Integração
+TKT-0133,Renata Vieira | Suporte Geral,Cliente Lago,2026-11-03T21:02-03:00,2026-11-03T21:10-03:00,2026-11-03T22:09-03:00,8,67,solved,Permissões,whatsapp,alta,sim,bom,Suporte Geral
+TKT-0134,Marcos Almeida | Suporte Faturamento,Cliente Lago,2026-12-09T20:00-03:00,2026-12-09T20:04-03:00,2026-12-09T21:52-03:00,4,112,solved,Faturamento,chat,alta,sim,bom,Faturamento
+TKT-0135,Rafael Moreira | Suporte Faturamento,Cliente Serra,2026-12-14T18:32-03:00,2026-12-14T18:36-03:00,2026-12-14T19:11-03:00,4,39,solved,Faturamento,chat,normal,nao,,Faturamento
+TKT-0136,Larissa Mendes | Suporte Integração,Cliente Horizonte,2026-12-25T17:52-03:00,2026-12-25T19:07-03:00,2026-12-25T20:23-03:00,75,151,solved,Integração,whatsapp,normal,nao,,Integração
+TKT-0137,Ana Carvalho | Suporte Geral,Cliente Cedro,2026-10-21T23:13-03:00,2026-10-21T23:37-03:00,2026-10-22T00:35-03:00,24,82,solved,Acesso,email,normal,nao,,Suporte Geral
+TKT-0138,Paula Ribeiro | Suporte Financeiro,Cliente Horizonte,2026-11-22T19:51-03:00,2026-11-22T20:16-03:00,2026-11-22T21:12-03:00,25,81,solved,Financeiro,chat,normal,sim,bom,Financeiro
+TKT-0139,Diego Pereira | Suporte Integração,Cliente Horizonte,2026-10-04T09:19-03:00,2026-10-04T09:39-03:00,2026-10-04T11:10-03:00,20,111,solved,Integração,email,normal,sim,bom,Integração
+TKT-0140,Carolina Melo | Suporte Transportes,Cliente Aurora,2026-10-01T15:35-03:00,2026-10-01T15:49-03:00,2026-10-01T17:02-03:00,14,87,solved,Transporte,email,normal,nao,,Transportes
+TKT-0141,Paula Ribeiro | Suporte Financeiro,Cliente Serra,2026-11-05T22:08-03:00,,,,,open,Financeiro,whatsapp,normal,nao,,Financeiro
+TKT-0142,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-11-07T07:12-03:00,2026-11-07T07:29-03:00,2026-11-07T07:35-03:00,17,23,solved,Acesso,chat,urgente,nao,,Suporte Geral
+TKT-0143,Vinícius Ramos | Suporte Transportes,Cliente Horizonte,2026-11-21T18:46-03:00,2026-11-21T18:48-03:00,2026-11-21T20:02-03:00,2,76,solved,Transporte,whatsapp,normal,nao,,Transportes
+TKT-0144,Renata Vieira | Suporte Geral,Cliente Lago,2026-10-09T21:01-03:00,2026-10-09T21:27-03:00,2026-10-09T22:07-03:00,26,66,solved,Permissões,web,normal,sim,ruim,Suporte Geral
+TKT-0145,Pedro Batista | Suporte Geral,Cliente Horizonte,2026-11-13T09:30-03:00,2026-11-13T09:31-03:00,2026-11-13T11:24-03:00,1,114,solved,Permissões,chat,urgente,nao,,Suporte Geral
+TKT-0146,Rafael Moreira | Suporte Faturamento,Cliente Aurora,2026-11-15T10:21-03:00,2026-11-15T10:23-03:00,2026-11-15T11:10-03:00,2,49,solved,Faturamento,chat,normal,sim,bom,Faturamento
+TKT-0147,Pedro Batista | Suporte Geral,Cliente Cedro,2026-12-07T17:11-03:00,2026-12-07T17:23-03:00,2026-12-07T18:45-03:00,12,94,solved,Permissões,email,normal,nao,,Suporte Geral
+TKT-0148,Diego Pereira | Suporte Integração,Cliente Lago,2026-12-24T01:01-03:00,,,,,open,Integração,email,normal,nao,,Integração
+TKT-0149,Marcos Almeida | Suporte Faturamento,Cliente Serra,2026-10-04T12:12-03:00,2026-10-04T12:29-03:00,2026-10-04T12:44-03:00,17,32,solved,Faturamento,chat,normal,nao,,Faturamento
+TKT-0150,André Nascimento | Suporte Frontend,Cliente Horizonte,2026-10-30T11:07-03:00,2026-10-30T11:22-03:00,,15,,pending,Frontend,web,normal,nao,,Frontend
+TKT-0151,Marcos Almeida | Suporte Faturamento,Cliente Cedro,2026-12-18T10:56-03:00,2026-12-18T11:15-03:00,2026-12-18T12:40-03:00,19,104,solved,Faturamento,web,urgente,sim,bom,Faturamento
+TKT-0152,Ana Carvalho | Suporte Geral,Cliente Vale,2026-10-25T03:09-03:00,2026-10-25T03:12-03:00,2026-10-25T03:52-03:00,3,43,solved,Acesso,chat,normal,nao,,Suporte Geral
+TKT-0153,Larissa Mendes | Suporte Integração,Cliente Cedro,2026-10-18T23:37-03:00,2026-10-18T23:56-03:00,2026-10-19T01:01-03:00,19,84,solved,Integração,chat,alta,nao,,Integração
+TKT-0154,Carolina Melo | Suporte Transportes,Cliente Lago,2026-11-14T03:18-03:00,2026-11-14T03:42-03:00,,24,,pending,Transporte,whatsapp,normal,nao,,Transportes
+TKT-0155,Pedro Batista | Suporte Geral,Cliente Aurora,2026-12-14T18:43-03:00,2026-12-14T19:01-03:00,2026-12-14T19:46-03:00,18,63,solved,Permissões,whatsapp,alta,sim,bom,Suporte Geral
+TKT-0156,André Nascimento | Suporte Frontend,Cliente Serra,2026-12-01T22:10-03:00,2026-12-01T22:24-03:00,2026-12-01T23:33-03:00,14,83,solved,Frontend,email,alta,nao,,Frontend
+TKT-0157,Lucas Ferreira | Suporte Frontend,Cliente Serra,2026-11-29T21:11-03:00,2026-11-29T22:35-03:00,2026-11-29T23:53-03:00,84,162,solved,Frontend,chat,normal,nao,,Frontend
+TKT-0158,Lucas Ferreira | Suporte Frontend,Cliente Lago,2026-11-26T07:21-03:00,2026-11-26T08:02-03:00,2026-11-26T09:38-03:00,41,137,solved,Frontend,chat,normal,nao,,Frontend
+TKT-0159,Carolina Melo | Suporte Transportes,Cliente Serra,2026-10-24T14:52-03:00,2026-10-24T14:55-03:00,2026-10-24T16:00-03:00,3,68,solved,Transporte,chat,normal,sim,bom,Transportes
+TKT-0160,Renata Vieira | Suporte Geral,Cliente Vale,2026-11-05T17:19-03:00,2026-11-05T17:24-03:00,2026-11-05T18:45-03:00,5,86,solved,Permissões,web,normal,sim,ruim,Suporte Geral
+TKT-0161,Ana Carvalho | Suporte Geral,Cliente Vale,2026-11-29T05:13-03:00,2026-11-29T05:17-03:00,,4,,pending,Acesso,chat,normal,nao,,Suporte Geral
+TKT-0162,Pedro Batista | Suporte Geral,Cliente Serra,2026-10-08T00:27-03:00,,,,,open,Acesso,whatsapp,alta,nao,,Suporte Geral
+TKT-0163,Pedro Batista | Suporte Geral,Cliente Aurora,2026-10-29T04:40-03:00,2026-10-29T05:39-03:00,2026-10-29T06:38-03:00,59,118,solved,Relatórios,whatsapp,normal,nao,,Suporte Geral
+TKT-0164,Pedro Batista | Suporte Geral,Cliente Horizonte,2026-11-16T22:36-03:00,2026-11-16T22:50-03:00,2026-11-17T00:36-03:00,14,120,solved,Permissões,whatsapp,alta,sim,bom,Suporte Geral
+TKT-0165,Larissa Mendes | Suporte Integração,Cliente Serra,2026-12-17T23:22-03:00,2026-12-17T23:37-03:00,2026-12-18T00:12-03:00,15,50,solved,Integração,whatsapp,alta,sim,bom,Integração
+TKT-0166,André Nascimento | Suporte Frontend,Cliente Serra,2026-11-24T14:29-03:00,2026-11-24T14:32-03:00,2026-11-24T15:40-03:00,3,71,solved,Frontend,web,normal,sim,bom,Frontend
+TKT-0167,Diego Pereira | Suporte Integração,Cliente Vale,2026-10-29T02:54-03:00,2026-10-29T02:58-03:00,2026-10-29T03:39-03:00,4,45,solved,Integração,email,alta,nao,,Integração
+TKT-0168,Ana Carvalho | Suporte Geral,Cliente Vale,2026-10-06T12:09-03:00,2026-10-06T12:16-03:00,2026-10-06T12:37-03:00,7,28,solved,Relatórios,web,normal,sim,bom,Suporte Geral
+TKT-0169,Renata Vieira | Suporte Geral,Cliente Aurora,2026-11-14T08:21-03:00,2026-11-14T08:25-03:00,2026-11-14T10:24-03:00,4,123,solved,Acesso,whatsapp,normal,nao,,Suporte Geral
+TKT-0170,Vinícius Ramos | Suporte Transportes,Cliente Serra,2026-12-01T08:41-03:00,2026-12-01T09:00-03:00,2026-12-01T10:55-03:00,19,134,solved,Transporte,web,normal,nao,,Transportes
+TKT-0171,Renata Vieira | Suporte Geral,Cliente Serra,2026-10-03T06:20-03:00,2026-10-03T07:28-03:00,2026-10-03T09:35-03:00,68,195,solved,Acesso,email,normal,nao,,Suporte Geral
+TKT-0172,Thiago Azevedo | Suporte Marketplace,Cliente Lago,2026-10-25T12:04-03:00,2026-10-25T12:49-03:00,2026-10-25T13:30-03:00,45,86,solved,Marketplace,web,alta,sim,bom,Marketplace
+TKT-0173,Renata Vieira | Suporte Geral,Cliente Serra,2026-11-19T18:36-03:00,2026-11-19T18:42-03:00,2026-11-19T19:34-03:00,6,58,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0174,Pedro Batista | Suporte Geral,Cliente Cedro,2026-11-08T09:41-03:00,2026-11-08T09:57-03:00,2026-11-08T10:40-03:00,16,59,solved,Acesso,whatsapp,normal,sim,bom,Suporte Geral
+TKT-0175,Renata Vieira | Suporte Geral,Cliente Serra,2026-12-15T05:23-03:00,2026-12-15T05:36-03:00,2026-12-15T06:18-03:00,13,55,solved,Relatórios,email,alta,nao,,Suporte Geral
+TKT-0176,Diego Pereira | Suporte Integração,Cliente Serra,2026-11-30T00:25-03:00,2026-11-30T00:42-03:00,2026-11-30T01:07-03:00,17,42,solved,Integração,chat,normal,sim,bom,Integração
+TKT-0177,Pedro Batista | Suporte Geral,Cliente Aurora,2026-11-30T18:41-03:00,2026-11-30T18:43-03:00,2026-11-30T20:30-03:00,2,109,solved,Permissões,whatsapp,normal,nao,,Suporte Geral
+TKT-0178,Carolina Melo | Suporte Transportes,Cliente Cedro,2026-11-13T15:48-03:00,2026-11-13T16:06-03:00,2026-11-13T16:36-03:00,18,48,solved,Transporte,whatsapp,normal,sim,ruim,Transportes
+TKT-0179,Beatriz Costa | Suporte Frontend,Cliente Aurora,2026-10-07T01:46-03:00,2026-10-07T02:09-03:00,2026-10-07T03:27-03:00,23,101,solved,Frontend,email,alta,nao,,Frontend
+TKT-0180,Camila Duarte | Suporte Faturamento,Cliente Cedro,2026-12-11T04:31-03:00,2026-12-11T04:36-03:00,2026-12-11T05:28-03:00,5,57,solved,Faturamento,chat,normal,nao,,Faturamento
+TKT-0181,Juliana Martins | Suporte Financeiro,Cliente Cedro,2026-10-06T00:07-03:00,2026-10-06T00:20-03:00,2026-10-06T00:36-03:00,13,29,solved,Financeiro,email,normal,sim,bom,Financeiro
+TKT-0182,Felipe Cardoso | Suporte Marketplace,Cliente Serra,2026-11-13T00:04-03:00,2026-11-13T01:07-03:00,2026-11-13T01:57-03:00,63,113,solved,Marketplace,chat,normal,nao,,Marketplace
+TKT-0183,Camila Duarte | Suporte Faturamento,Cliente Horizonte,2026-10-02T17:07-03:00,2026-10-02T17:19-03:00,2026-10-02T18:38-03:00,12,91,solved,Faturamento,whatsapp,alta,sim,bom,Faturamento
+TKT-0184,Renata Vieira | Suporte Geral,Cliente Lago,2026-11-16T03:59-03:00,2026-11-16T04:21-03:00,2026-11-16T05:23-03:00,22,84,solved,Acesso,whatsapp,normal,nao,,Suporte Geral
+TKT-0185,Gabriela Rocha | Suporte Integração,Cliente Lago,2026-10-17T22:27-03:00,,,,,open,Integração,chat,alta,nao,,Integração
+TKT-0186,Pedro Batista | Suporte Geral,Cliente Lago,2026-11-20T16:20-03:00,2026-11-20T16:24-03:00,2026-11-20T17:37-03:00,4,77,solved,Acesso,web,normal,sim,bom,Suporte Geral
+TKT-0187,Rafael Moreira | Suporte Faturamento,Cliente Cedro,2026-10-02T13:54-03:00,,,,,open,Faturamento,email,normal,nao,,Faturamento
+TKT-0188,Ana Carvalho | Suporte Geral,Cliente Vale,2026-12-13T23:42-03:00,2026-12-14T00:02-03:00,2026-12-14T01:48-03:00,20,126,solved,Permissões,whatsapp,urgente,nao,,Suporte Geral
+TKT-0189,Marcos Almeida | Suporte Faturamento,Cliente Serra,2026-11-14T09:42-03:00,2026-11-14T09:48-03:00,,6,,pending,Faturamento,email,normal,nao,,Faturamento
+TKT-0190,Camila Duarte | Suporte Faturamento,Cliente Cedro,2026-11-05T04:32-03:00,2026-11-05T04:54-03:00,2026-11-05T06:16-03:00,22,104,solved,Faturamento,chat,normal,nao,,Faturamento
+TKT-0191,Carolina Melo | Suporte Transportes,Cliente Cedro,2026-10-08T18:08-03:00,2026-10-08T19:36-03:00,2026-10-08T21:10-03:00,88,182,solved,Transporte,chat,normal,sim,bom,Transportes
+TKT-0192,Vinícius Ramos | Suporte Transportes,Cliente Lago,2026-12-07T06:16-03:00,2026-12-07T07:45-03:00,2026-12-07T09:16-03:00,89,180,solved,Transporte,web,urgente,sim,bom,Transportes
+TKT-0193,Bruno Teixeira | Suporte Financeiro,Cliente Horizonte,2026-11-02T20:57-03:00,2026-11-02T21:08-03:00,2026-11-02T22:00-03:00,11,63,solved,Financeiro,whatsapp,normal,nao,,Financeiro
+TKT-0194,Carolina Melo | Suporte Transportes,Cliente Aurora,2026-10-17T09:38-03:00,2026-10-17T10:36-03:00,,58,,pending,Transporte,email,normal,nao,,Transportes
+TKT-0195,Ana Carvalho | Suporte Geral,Cliente Aurora,2026-10-09T13:39-03:00,2026-10-09T13:44-03:00,2026-10-09T14:50-03:00,5,71,solved,Acesso,chat,alta,sim,bom,Suporte Geral
+TKT-0196,Paula Ribeiro | Suporte Financeiro,Cliente Horizonte,2026-10-21T20:25-03:00,2026-10-21T20:26-03:00,2026-10-21T21:53-03:00,1,88,solved,Financeiro,chat,normal,nao,,Financeiro
+TKT-0197,André Nascimento | Suporte Frontend,Cliente Serra,2026-10-17T11:35-03:00,2026-10-17T12:34-03:00,2026-10-17T14:00-03:00,59,145,solved,Frontend,email,normal,nao,,Frontend
+TKT-0198,Ana Carvalho | Suporte Geral,Cliente Cedro,2026-10-25T14:27-03:00,2026-10-25T14:49-03:00,2026-10-25T15:15-03:00,22,48,solved,Relatórios,chat,normal,nao,,Suporte Geral
+TKT-0199,Ana Carvalho | Suporte Geral,Cliente Vale,2026-11-05T18:57-03:00,2026-11-05T19:00-03:00,2026-11-05T20:09-03:00,3,72,solved,Permissões,chat,alta,sim,bom,Suporte Geral
+TKT-0200,Mariana Lopes | Suporte Marketplace,Cliente Aurora,2026-12-21T18:43-03:00,2026-12-21T20:06-03:00,2026-12-21T21:43-03:00,83,180,solved,Marketplace,chat,alta,sim,bom,Marketplace
+TKT-0201,Ana Carvalho | Suporte Geral,Cliente Cedro,2026-11-05T23:38-03:00,2026-11-05T23:42-03:00,2026-11-06T00:51-03:00,4,73,solved,Permissões,email,normal,nao,,Suporte Geral
+TKT-0202,Thiago Azevedo | Suporte Marketplace,Cliente Lago,2026-10-10T10:08-03:00,2026-10-10T10:46-03:00,2026-10-10T11:33-03:00,38,85,solved,Marketplace,whatsapp,normal,sim,bom,Marketplace
+TKT-0203,Rafael Moreira | Suporte Faturamento,Cliente Horizonte,2026-10-11T18:43-03:00,2026-10-11T19:05-03:00,2026-10-11T20:22-03:00,22,99,solved,Faturamento,chat,normal,sim,bom,Faturamento
+TKT-0204,Ana Carvalho | Suporte Geral,Cliente Aurora,2026-11-18T16:11-03:00,2026-11-18T16:28-03:00,2026-11-18T17:00-03:00,17,49,solved,Permissões,web,normal,nao,,Suporte Geral
+TKT-0205,Felipe Cardoso | Suporte Marketplace,Cliente Vale,2026-10-05T04:37-03:00,2026-10-05T04:58-03:00,2026-10-05T06:30-03:00,21,113,solved,Marketplace,web,normal,nao,,Marketplace
+TKT-0206,Beatriz Costa | Suporte Frontend,Cliente Lago,2026-12-09T10:45-03:00,2026-12-09T11:47-03:00,2026-12-09T13:05-03:00,62,140,solved,Frontend,chat,normal,sim,bom,Frontend
+TKT-0207,Ana Carvalho | Suporte Geral,Cliente Lago,2026-11-02T13:46-03:00,2026-11-02T13:57-03:00,2026-11-02T15:38-03:00,11,112,solved,Acesso,chat,normal,sim,bom,Suporte Geral
+TKT-0208,Pedro Batista | Suporte Geral,Cliente Horizonte,2026-11-02T17:23-03:00,2026-11-02T17:36-03:00,2026-11-02T18:54-03:00,13,91,solved,Permissões,email,urgente,sim,bom,Suporte Geral
+TKT-0209,Marcos Almeida | Suporte Faturamento,Cliente Horizonte,2026-11-07T17:59-03:00,2026-11-07T18:32-03:00,2026-11-07T19:57-03:00,33,118,solved,Faturamento,email,normal,nao,,Faturamento
+TKT-0210,Carolina Melo | Suporte Transportes,Cliente Horizonte,2026-11-28T02:25-03:00,2026-11-28T03:18-03:00,2026-11-28T04:56-03:00,53,151,solved,Transporte,web,normal,nao,,Transportes
+TKT-0211,Diego Pereira | Suporte Integração,Cliente Cedro,2026-12-06T19:10-03:00,2026-12-06T19:28-03:00,2026-12-06T20:25-03:00,18,75,solved,Integração,web,normal,nao,,Integração
+TKT-0212,Renata Vieira | Suporte Geral,Cliente Aurora,2026-11-22T10:11-03:00,,,,,open,Relatórios,web,alta,nao,,Suporte Geral
+TKT-0213,Paula Ribeiro | Suporte Financeiro,Cliente Horizonte,2026-10-30T12:20-03:00,2026-10-30T12:34-03:00,2026-10-30T13:16-03:00,14,56,solved,Financeiro,whatsapp,normal,nao,,Financeiro
+TKT-0214,Ana Carvalho | Suporte Geral,Cliente Lago,2026-12-18T13:26-03:00,2026-12-18T13:33-03:00,2026-12-18T14:51-03:00,7,85,solved,Acesso,email,normal,sim,bom,Suporte Geral
+TKT-0215,Marcos Almeida | Suporte Faturamento,Cliente Aurora,2026-11-20T06:38-03:00,2026-11-20T06:53-03:00,2026-11-20T08:00-03:00,15,82,solved,Faturamento,whatsapp,normal,sim,ruim,Faturamento
+TKT-0216,Eduardo Freitas | Suporte Transportes,Cliente Serra,2026-11-21T18:00-03:00,2026-11-21T18:16-03:00,2026-11-21T19:24-03:00,16,84,solved,Transporte,whatsapp,normal,sim,bom,Transportes
+TKT-0217,Lucas Ferreira | Suporte Frontend,Cliente Horizonte,2026-10-09T04:11-03:00,2026-10-09T04:21-03:00,2026-10-09T05:28-03:00,10,77,solved,Frontend,web,normal,sim,bom,Frontend
+TKT-0218,Carolina Melo | Suporte Transportes,Cliente Lago,2026-12-15T14:45-03:00,2026-12-15T14:50-03:00,2026-12-15T15:37-03:00,5,52,solved,Transporte,email,normal,sim,bom,Transportes
+TKT-0219,Lucas Ferreira | Suporte Frontend,Cliente Lago,2026-11-19T18:57-03:00,2026-11-19T19:21-03:00,2026-11-19T20:36-03:00,24,99,solved,Frontend,whatsapp,normal,nao,,Frontend
+TKT-0220,Pedro Batista | Suporte Geral,Cliente Lago,2026-11-27T01:30-03:00,2026-11-27T01:38-03:00,2026-11-27T03:06-03:00,8,96,solved,Permissões,web,normal,sim,ruim,Suporte Geral
+TKT-0221,Vinícius Ramos | Suporte Transportes,Cliente Cedro,2026-12-02T02:07-03:00,2026-12-02T03:35-03:00,2026-12-02T05:27-03:00,88,200,solved,Transporte,chat,normal,nao,,Transportes
+TKT-0222,Diego Pereira | Suporte Integração,Cliente Cedro,2026-11-01T02:58-03:00,2026-11-01T03:05-03:00,2026-11-01T04:05-03:00,7,67,solved,Integração,whatsapp,normal,nao,,Integração
+TKT-0223,Ana Carvalho | Suporte Geral,Cliente Serra,2026-10-26T06:19-03:00,2026-10-26T06:21-03:00,2026-10-26T07:42-03:00,2,83,solved,Permissões,whatsapp,alta,nao,,Suporte Geral
+TKT-0224,Marcos Almeida | Suporte Faturamento,Cliente Vale,2026-11-15T03:26-03:00,2026-11-15T03:51-03:00,2026-11-15T04:48-03:00,25,82,solved,Faturamento,email,normal,nao,,Faturamento
+TKT-0225,Lucas Ferreira | Suporte Frontend,Cliente Lago,2026-10-18T05:02-03:00,2026-10-18T05:36-03:00,2026-10-18T07:13-03:00,34,131,solved,Frontend,email,normal,sim,bom,Frontend
+TKT-0226,André Nascimento | Suporte Frontend,Cliente Serra,2026-10-18T21:08-03:00,2026-10-18T21:29-03:00,2026-10-18T22:06-03:00,21,58,solved,Frontend,chat,alta,sim,bom,Frontend
+TKT-0227,Ana Carvalho | Suporte Geral,Cliente Lago,2026-10-12T06:43-03:00,2026-10-12T06:47-03:00,2026-10-12T08:39-03:00,4,116,solved,Permissões,web,normal,sim,bom,Suporte Geral
+TKT-0228,Lucas Ferreira | Suporte Frontend,Cliente Cedro,2026-10-24T04:13-03:00,,,,,open,Frontend,whatsapp,normal,nao,,Frontend
+TKT-0229,Pedro Batista | Suporte Geral,Cliente Aurora,2026-12-17T16:22-03:00,2026-12-17T16:40-03:00,2026-12-17T17:57-03:00,18,95,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0230,Ana Carvalho | Suporte Geral,Cliente Serra,2026-10-16T06:09-03:00,2026-10-16T06:17-03:00,2026-10-16T07:43-03:00,8,94,solved,Acesso,web,alta,nao,,Suporte Geral
+TKT-0231,Eduardo Freitas | Suporte Transportes,Cliente Cedro,2026-10-27T09:19-03:00,2026-10-27T10:37-03:00,2026-10-27T11:46-03:00,78,147,solved,Transporte,chat,alta,nao,,Transportes
+TKT-0232,André Nascimento | Suporte Frontend,Cliente Cedro,2026-10-25T01:24-03:00,2026-10-25T02:11-03:00,2026-10-25T02:49-03:00,47,85,solved,Frontend,email,urgente,sim,bom,Frontend
+TKT-0233,Renata Vieira | Suporte Geral,Cliente Serra,2026-10-20T19:55-03:00,2026-10-20T20:42-03:00,2026-10-20T20:56-03:00,47,61,solved,Acesso,chat,alta,nao,,Suporte Geral
+TKT-0234,Beatriz Costa | Suporte Frontend,Cliente Aurora,2026-10-03T13:49-03:00,2026-10-03T14:03-03:00,2026-10-03T14:36-03:00,14,47,solved,Frontend,email,normal,nao,,Frontend
+TKT-0235,Diego Pereira | Suporte Integração,Cliente Horizonte,2026-11-11T08:03-03:00,2026-11-11T08:25-03:00,2026-11-11T09:08-03:00,22,65,solved,Integração,chat,normal,nao,,Integração
+TKT-0236,Camila Duarte | Suporte Faturamento,Cliente Vale,2026-12-22T07:45-03:00,2026-12-22T08:09-03:00,2026-12-22T09:54-03:00,24,129,solved,Faturamento,web,normal,sim,bom,Faturamento
+TKT-0237,Renata Vieira | Suporte Geral,Cliente Serra,2026-12-14T05:15-03:00,,,,,open,Acesso,email,normal,nao,,Suporte Geral
+TKT-0238,Beatriz Costa | Suporte Frontend,Cliente Horizonte,2026-10-05T00:58-03:00,2026-10-05T01:31-03:00,2026-10-05T02:51-03:00,33,113,solved,Frontend,whatsapp,normal,sim,bom,Frontend
+TKT-0239,Bruno Teixeira | Suporte Financeiro,Cliente Aurora,2026-11-15T05:13-03:00,2026-11-15T05:36-03:00,2026-11-15T06:18-03:00,23,65,solved,Financeiro,email,normal,nao,,Financeiro
+TKT-0240,Paula Ribeiro | Suporte Financeiro,Cliente Lago,2026-10-21T01:20-03:00,2026-10-21T02:03-03:00,2026-10-21T02:57-03:00,43,97,solved,Financeiro,email,normal,nao,,Financeiro
+TKT-0241,Camila Duarte | Suporte Faturamento,Cliente Aurora,2026-12-02T18:23-03:00,2026-12-02T18:25-03:00,2026-12-02T19:17-03:00,2,54,solved,Faturamento,email,normal,sim,bom,Faturamento
+TKT-0242,Pedro Batista | Suporte Geral,Cliente Horizonte,2026-11-07T08:56-03:00,2026-11-07T08:58-03:00,2026-11-07T09:51-03:00,2,55,solved,Permissões,chat,normal,sim,bom,Suporte Geral
+TKT-0243,Renata Vieira | Suporte Geral,Cliente Lago,2026-11-12T11:31-03:00,2026-11-12T11:47-03:00,2026-11-12T12:02-03:00,16,31,solved,Permissões,web,normal,nao,,Suporte Geral
+TKT-0244,Rafael Moreira | Suporte Faturamento,Cliente Cedro,2026-12-18T05:19-03:00,2026-12-18T05:32-03:00,2026-12-18T06:56-03:00,13,97,solved,Faturamento,chat,normal,sim,bom,Faturamento
+TKT-0245,Larissa Mendes | Suporte Integração,Cliente Vale,2026-11-27T12:42-03:00,2026-11-27T12:44-03:00,2026-11-27T13:27-03:00,2,45,solved,Integração,whatsapp,normal,nao,,Integração
+TKT-0246,Renata Vieira | Suporte Geral,Cliente Cedro,2026-10-16T14:20-03:00,2026-10-16T14:39-03:00,2026-10-16T15:31-03:00,19,71,solved,Permissões,chat,alta,sim,ruim,Suporte Geral
+TKT-0247,André Nascimento | Suporte Frontend,Cliente Aurora,2026-12-16T05:40-03:00,2026-12-16T06:02-03:00,,22,,pending,Frontend,email,normal,nao,,Frontend
+TKT-0248,Thiago Azevedo | Suporte Marketplace,Cliente Aurora,2026-11-30T05:47-03:00,2026-11-30T05:50-03:00,2026-11-30T07:56-03:00,3,129,solved,Marketplace,whatsapp,normal,sim,bom,Marketplace
+TKT-0249,Renata Vieira | Suporte Geral,Cliente Serra,2026-12-23T01:53-03:00,2026-12-23T01:58-03:00,2026-12-23T03:49-03:00,5,116,solved,Acesso,chat,normal,nao,,Suporte Geral
+TKT-0250,Mariana Lopes | Suporte Marketplace,Cliente Aurora,2026-11-28T19:28-03:00,2026-11-28T19:33-03:00,2026-11-28T20:16-03:00,5,48,solved,Marketplace,chat,normal,sim,bom,Marketplace
+TKT-0251,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-10-06T09:36-03:00,2026-10-06T09:52-03:00,2026-10-06T10:27-03:00,16,51,solved,Permissões,web,normal,sim,bom,Suporte Geral
+TKT-0252,André Nascimento | Suporte Frontend,Cliente Serra,2026-10-26T20:43-03:00,2026-10-26T20:47-03:00,2026-10-26T22:19-03:00,4,96,solved,Frontend,email,urgente,nao,,Frontend
+TKT-0253,Pedro Batista | Suporte Geral,Cliente Horizonte,2026-12-19T04:57-03:00,2026-12-19T05:07-03:00,2026-12-19T06:12-03:00,10,75,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0254,Bruno Teixeira | Suporte Financeiro,Cliente Aurora,2026-12-23T07:24-03:00,2026-12-23T07:35-03:00,2026-12-23T08:24-03:00,11,60,solved,Financeiro,email,normal,nao,,Financeiro
+TKT-0255,Carolina Melo | Suporte Transportes,Cliente Serra,2026-12-15T01:18-03:00,2026-12-15T01:29-03:00,2026-12-15T01:42-03:00,11,24,solved,Transporte,web,normal,nao,,Transportes
+TKT-0256,Pedro Batista | Suporte Geral,Cliente Serra,2026-10-22T15:25-03:00,2026-10-22T15:48-03:00,2026-10-22T16:44-03:00,23,79,solved,Acesso,chat,alta,nao,,Suporte Geral
+TKT-0257,Pedro Batista | Suporte Geral,Cliente Serra,2026-11-25T04:50-03:00,2026-11-25T05:00-03:00,2026-11-25T06:08-03:00,10,78,solved,Permissões,email,alta,nao,,Suporte Geral
+TKT-0258,Carolina Melo | Suporte Transportes,Cliente Aurora,2026-11-21T00:24-03:00,2026-11-21T00:43-03:00,2026-11-21T01:13-03:00,19,49,solved,Transporte,chat,normal,sim,bom,Transportes
+TKT-0259,Eduardo Freitas | Suporte Transportes,Cliente Cedro,2026-10-26T14:56-03:00,2026-10-26T14:58-03:00,2026-10-26T15:36-03:00,2,40,solved,Transporte,whatsapp,normal,nao,,Transportes
+TKT-0260,Carolina Melo | Suporte Transportes,Cliente Lago,2026-11-06T23:11-03:00,2026-11-06T23:15-03:00,2026-11-06T23:23-03:00,4,12,solved,Transporte,web,normal,nao,,Transportes
+TKT-0261,Lucas Ferreira | Suporte Frontend,Cliente Cedro,2026-11-15T03:46-03:00,2026-11-15T03:47-03:00,2026-11-15T04:52-03:00,1,66,solved,Frontend,web,normal,sim,bom,Frontend
+TKT-0262,Renata Vieira | Suporte Geral,Cliente Vale,2026-11-07T10:28-03:00,2026-11-07T10:43-03:00,2026-11-07T12:23-03:00,15,115,solved,Permissões,whatsapp,urgente,sim,bom,Suporte Geral
+TKT-0263,Gabriela Rocha | Suporte Integração,Cliente Horizonte,2026-12-23T11:32-03:00,,,,,open,Integração,whatsapp,normal,nao,,Integração
+TKT-0264,Bruno Teixeira | Suporte Financeiro,Cliente Serra,2026-10-02T16:28-03:00,2026-10-02T16:42-03:00,2026-10-02T18:15-03:00,14,107,solved,Financeiro,whatsapp,normal,nao,,Financeiro
+TKT-0265,Eduardo Freitas | Suporte Transportes,Cliente Aurora,2026-11-10T15:51-03:00,2026-11-10T16:04-03:00,2026-11-10T17:07-03:00,13,76,solved,Transporte,chat,normal,sim,bom,Transportes
+TKT-0266,Juliana Martins | Suporte Financeiro,Cliente Vale,2026-12-12T18:41-03:00,,,,,open,Financeiro,email,normal,nao,,Financeiro
+TKT-0267,André Nascimento | Suporte Frontend,Cliente Vale,2026-10-28T00:26-03:00,,,,,open,Frontend,chat,alta,nao,,Frontend
+TKT-0268,Bruno Teixeira | Suporte Financeiro,Cliente Horizonte,2026-11-12T10:56-03:00,2026-11-12T10:57-03:00,2026-11-12T12:00-03:00,1,64,solved,Financeiro,chat,normal,sim,bom,Financeiro
+TKT-0269,Pedro Batista | Suporte Geral,Cliente Aurora,2026-11-19T10:58-03:00,2026-11-19T12:05-03:00,2026-11-19T12:26-03:00,67,88,solved,Permissões,email,normal,sim,ruim,Suporte Geral
+TKT-0270,Eduardo Freitas | Suporte Transportes,Cliente Serra,2026-10-07T08:33-03:00,2026-10-07T08:57-03:00,2026-10-07T10:39-03:00,24,126,solved,Transporte,chat,alta,nao,,Transportes
+TKT-0271,Felipe Cardoso | Suporte Marketplace,Cliente Vale,2026-11-03T19:06-03:00,2026-11-03T19:11-03:00,2026-11-03T20:58-03:00,5,112,solved,Marketplace,whatsapp,normal,nao,,Marketplace
+TKT-0272,Gabriela Rocha | Suporte Integração,Cliente Vale,2026-12-18T21:00-03:00,2026-12-18T21:50-03:00,,50,,pending,Integração,web,normal,nao,,Integração
+TKT-0273,Carolina Melo | Suporte Transportes,Cliente Serra,2026-10-14T17:50-03:00,2026-10-14T17:53-03:00,2026-10-14T19:30-03:00,3,100,solved,Transporte,email,alta,sim,bom,Transportes
+TKT-0274,Lucas Ferreira | Suporte Frontend,Cliente Serra,2026-11-30T14:55-03:00,2026-11-30T15:57-03:00,2026-11-30T17:28-03:00,62,153,solved,Frontend,whatsapp,normal,nao,,Frontend
+TKT-0275,Lucas Ferreira | Suporte Frontend,Cliente Cedro,2026-11-17T16:12-03:00,2026-11-17T16:24-03:00,2026-11-17T16:58-03:00,12,46,solved,Frontend,email,alta,sim,bom,Frontend
+TKT-0276,Diego Pereira | Suporte Integração,Cliente Serra,2026-10-06T18:33-03:00,2026-10-06T18:54-03:00,2026-10-06T19:37-03:00,21,64,solved,Integração,email,normal,nao,,Integração
+TKT-0277,Lucas Ferreira | Suporte Frontend,Cliente Cedro,2026-12-03T01:40-03:00,2026-12-03T03:02-03:00,2026-12-03T03:44-03:00,82,124,solved,Frontend,chat,normal,nao,,Frontend
+TKT-0278,Paula Ribeiro | Suporte Financeiro,Cliente Serra,2026-11-04T19:46-03:00,2026-11-04T19:48-03:00,2026-11-04T21:32-03:00,2,106,solved,Financeiro,email,normal,nao,,Financeiro
+TKT-0279,Pedro Batista | Suporte Geral,Cliente Serra,2026-12-08T16:07-03:00,2026-12-08T16:09-03:00,2026-12-08T17:43-03:00,2,96,solved,Acesso,chat,alta,nao,,Suporte Geral
+TKT-0280,Larissa Mendes | Suporte Integração,Cliente Aurora,2026-11-01T14:01-03:00,2026-11-01T14:24-03:00,2026-11-01T15:00-03:00,23,59,solved,Integração,email,normal,nao,,Integração
+TKT-0281,Ana Carvalho | Suporte Geral,Cliente Vale,2026-11-01T11:27-03:00,2026-11-01T12:36-03:00,2026-11-01T13:34-03:00,69,127,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0282,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-11-02T19:43-03:00,2026-11-02T19:52-03:00,2026-11-02T20:18-03:00,9,35,solved,Permissões,web,normal,nao,,Suporte Geral
+TKT-0283,Bruno Teixeira | Suporte Financeiro,Cliente Cedro,2026-11-29T01:12-03:00,2026-11-29T01:29-03:00,2026-11-29T01:39-03:00,17,27,solved,Financeiro,whatsapp,normal,nao,,Financeiro
+TKT-0284,André Nascimento | Suporte Frontend,Cliente Lago,2026-12-15T06:03-03:00,2026-12-15T06:08-03:00,,5,,pending,Frontend,whatsapp,normal,nao,,Frontend
+TKT-0285,Lucas Ferreira | Suporte Frontend,Cliente Lago,2026-11-14T05:03-03:00,2026-11-14T05:26-03:00,2026-11-14T07:06-03:00,23,123,solved,Frontend,chat,normal,sim,bom,Frontend
+TKT-0286,André Nascimento | Suporte Frontend,Cliente Cedro,2026-10-08T15:26-03:00,2026-10-08T15:37-03:00,2026-10-08T16:04-03:00,11,38,solved,Frontend,chat,normal,nao,,Frontend
+TKT-0287,Renata Vieira | Suporte Geral,Cliente Horizonte,2026-12-23T18:15-03:00,2026-12-23T18:32-03:00,2026-12-23T19:26-03:00,17,71,solved,Permissões,whatsapp,normal,sim,bom,Suporte Geral
+TKT-0288,Ana Carvalho | Suporte Geral,Cliente Cedro,2026-11-06T11:55-03:00,2026-11-06T11:57-03:00,2026-11-06T13:32-03:00,2,97,solved,Acesso,email,normal,nao,,Suporte Geral
+TKT-0289,Renata Vieira | Suporte Geral,Cliente Serra,2026-11-17T06:34-03:00,2026-11-17T07:10-03:00,2026-11-17T07:49-03:00,36,75,solved,Acesso,web,normal,sim,bom,Suporte Geral
+TKT-0290,Ana Carvalho | Suporte Geral,Cliente Aurora,2026-11-15T11:39-03:00,2026-11-15T12:28-03:00,2026-11-15T12:52-03:00,49,73,solved,Acesso,whatsapp,alta,sim,ruim,Suporte Geral
+TKT-0291,André Nascimento | Suporte Frontend,Cliente Aurora,2026-10-28T01:59-03:00,2026-10-28T02:10-03:00,2026-10-28T02:34-03:00,11,35,solved,Frontend,web,alta,sim,ruim,Frontend
+TKT-0292,Larissa Mendes | Suporte Integração,Cliente Horizonte,2026-12-01T03:31-03:00,2026-12-01T03:39-03:00,2026-12-01T05:36-03:00,8,125,solved,Integração,email,normal,sim,ruim,Integração
+TKT-0293,Rafael Moreira | Suporte Faturamento,Cliente Lago,2026-11-07T19:39-03:00,2026-11-07T19:46-03:00,2026-11-07T21:16-03:00,7,97,solved,Faturamento,web,normal,nao,,Faturamento
+TKT-0294,Larissa Mendes | Suporte Integração,Cliente Vale,2026-12-25T00:36-03:00,2026-12-25T00:40-03:00,,4,,pending,Integração,web,normal,nao,,Integração
+TKT-0295,Ana Carvalho | Suporte Geral,Cliente Aurora,2026-12-02T14:28-03:00,2026-12-02T14:51-03:00,2026-12-02T15:58-03:00,23,90,solved,Relatórios,web,urgente,nao,,Suporte Geral
+TKT-0296,André Nascimento | Suporte Frontend,Cliente Vale,2026-12-24T10:53-03:00,2026-12-24T11:04-03:00,,11,,pending,Frontend,whatsapp,alta,nao,,Frontend
+TKT-0297,Ana Carvalho | Suporte Geral,Cliente Lago,2026-10-08T23:29-03:00,,,,,open,Acesso,web,normal,nao,,Suporte Geral
+TKT-0298,Vinícius Ramos | Suporte Transportes,Cliente Horizonte,2026-11-23T18:42-03:00,2026-11-23T18:44-03:00,,2,,pending,Transporte,web,alta,nao,,Transportes
+TKT-0299,Diego Pereira | Suporte Integração,Cliente Cedro,2026-11-14T21:37-03:00,2026-11-14T22:50-03:00,2026-11-15T00:24-03:00,73,167,solved,Integração,email,alta,nao,,Integração
+TKT-0300,Gabriela Rocha | Suporte Integração,Cliente Serra,2026-12-11T12:31-03:00,2026-12-11T13:33-03:00,2026-12-11T13:49-03:00,62,78,solved,Integração,chat,normal,sim,bom,Integração
+TKT-0301,Renata Vieira | Suporte Geral,Cliente Serra,2026-11-13T13:41-03:00,2026-11-13T13:49-03:00,2026-11-13T15:43-03:00,8,122,solved,Permissões,email,normal,sim,bom,Suporte Geral
+TKT-0302,Eduardo Freitas | Suporte Transportes,Cliente Aurora,2026-10-04T00:53-03:00,2026-10-04T01:02-03:00,2026-10-04T02:02-03:00,9,69,solved,Transporte,web,normal,sim,bom,Transportes
+TKT-0303,Renata Vieira | Suporte Geral,Cliente Vale,2026-10-04T19:45-03:00,2026-10-04T19:49-03:00,2026-10-04T21:30-03:00,4,105,solved,Relatórios,chat,alta,nao,,Suporte Geral
+TKT-0304,Beatriz Costa | Suporte Frontend,Cliente Serra,2026-10-25T16:35-03:00,2026-10-25T16:51-03:00,,16,,pending,Frontend,chat,urgente,nao,,Frontend
+TKT-0305,Eduardo Freitas | Suporte Transportes,Cliente Lago,2026-11-21T22:12-03:00,2026-11-21T22:16-03:00,2026-11-21T23:15-03:00,4,63,solved,Transporte,chat,alta,sim,bom,Transportes
+TKT-0306,Diego Pereira | Suporte Integração,Cliente Lago,2026-10-14T06:53-03:00,2026-10-14T07:33-03:00,2026-10-14T09:00-03:00,40,127,solved,Integração,chat,normal,nao,,Integração
+TKT-0307,Larissa Mendes | Suporte Integração,Cliente Lago,2026-12-11T15:52-03:00,,,,,open,Integração,email,normal,nao,,Integração
+TKT-0308,Lucas Ferreira | Suporte Frontend,Cliente Aurora,2026-10-20T14:22-03:00,2026-10-20T14:45-03:00,2026-10-20T15:16-03:00,23,54,solved,Frontend,whatsapp,normal,sim,bom,Frontend
+TKT-0309,Eduardo Freitas | Suporte Transportes,Cliente Aurora,2026-11-12T16:37-03:00,2026-11-12T16:38-03:00,2026-11-12T17:45-03:00,1,68,solved,Transporte,chat,normal,nao,,Transportes
+TKT-0310,Beatriz Costa | Suporte Frontend,Cliente Serra,2026-10-03T12:52-03:00,2026-10-03T13:08-03:00,2026-10-03T14:22-03:00,16,90,solved,Frontend,email,normal,sim,ruim,Frontend
+TKT-0311,André Nascimento | Suporte Frontend,Cliente Aurora,2026-10-08T20:43-03:00,2026-10-08T21:00-03:00,2026-10-08T21:48-03:00,17,65,solved,Frontend,email,alta,sim,ruim,Frontend
+TKT-0312,Pedro Batista | Suporte Geral,Cliente Horizonte,2026-10-12T16:56-03:00,2026-10-12T17:02-03:00,2026-10-12T17:54-03:00,6,58,solved,Permissões,email,normal,sim,bom,Suporte Geral
+TKT-0313,Pedro Batista | Suporte Geral,Cliente Vale,2026-10-13T15:58-03:00,,,,,open,Permissões,chat,alta,nao,,Suporte Geral
+TKT-0314,Pedro Batista | Suporte Geral,Cliente Lago,2026-11-11T21:16-03:00,2026-11-11T21:25-03:00,2026-11-11T22:57-03:00,9,101,solved,Permissões,whatsapp,normal,sim,bom,Suporte Geral
+TKT-0315,André Nascimento | Suporte Frontend,Cliente Aurora,2026-10-18T00:10-03:00,2026-10-18T00:26-03:00,2026-10-18T01:24-03:00,16,74,solved,Frontend,chat,alta,sim,bom,Frontend
+TKT-0316,Renata Vieira | Suporte Geral,Cliente Serra,2026-12-23T04:57-03:00,2026-12-23T05:02-03:00,2026-12-23T06:12-03:00,5,75,solved,Acesso,whatsapp,normal,sim,bom,Suporte Geral
+TKT-0317,Camila Duarte | Suporte Faturamento,Cliente Cedro,2026-12-12T16:22-03:00,2026-12-12T16:40-03:00,2026-12-12T17:12-03:00,18,50,solved,Faturamento,chat,normal,sim,ruim,Faturamento
+TKT-0318,André Nascimento | Suporte Frontend,Cliente Serra,2026-11-20T18:13-03:00,2026-11-20T18:17-03:00,2026-11-20T19:27-03:00,4,74,solved,Frontend,chat,normal,sim,bom,Frontend
+TKT-0319,Mariana Lopes | Suporte Marketplace,Cliente Cedro,2026-10-11T23:43-03:00,2026-10-12T00:07-03:00,2026-10-12T02:13-03:00,24,150,solved,Marketplace,whatsapp,normal,nao,,Marketplace
+TKT-0320,Vinícius Ramos | Suporte Transportes,Cliente Aurora,2026-11-28T07:07-03:00,2026-11-28T07:22-03:00,2026-11-28T09:14-03:00,15,127,solved,Transporte,whatsapp,alta,nao,,Transportes
+TKT-0321,Renata Vieira | Suporte Geral,Cliente Lago,2026-11-25T11:51-03:00,2026-11-25T12:01-03:00,2026-11-25T13:34-03:00,10,103,solved,Permissões,web,normal,sim,ruim,Suporte Geral
+TKT-0322,Carolina Melo | Suporte Transportes,Cliente Lago,2026-12-01T07:51-03:00,2026-12-01T08:02-03:00,2026-12-01T09:24-03:00,11,93,solved,Transporte,email,normal,sim,bom,Transportes
+TKT-0323,Gabriela Rocha | Suporte Integração,Cliente Serra,2026-10-01T12:54-03:00,2026-10-01T13:15-03:00,2026-10-01T14:09-03:00,21,75,solved,Integração,web,normal,sim,bom,Integração
+TKT-0324,Vinícius Ramos | Suporte Transportes,Cliente Aurora,2026-10-26T03:51-03:00,2026-10-26T03:54-03:00,2026-10-26T05:51-03:00,3,120,solved,Transporte,email,normal,sim,bom,Transportes
+TKT-0325,Thiago Azevedo | Suporte Marketplace,Cliente Horizonte,2026-10-18T08:18-03:00,2026-10-18T08:23-03:00,2026-10-18T09:57-03:00,5,99,solved,Marketplace,chat,alta,nao,,Marketplace
+TKT-0326,André Nascimento | Suporte Frontend,Cliente Vale,2026-11-04T03:07-03:00,2026-11-04T03:20-03:00,2026-11-04T04:56-03:00,13,109,solved,Frontend,email,normal,sim,bom,Frontend
+TKT-0327,Rafael Moreira | Suporte Faturamento,Cliente Lago,2026-10-20T11:33-03:00,2026-10-20T11:38-03:00,2026-10-20T12:30-03:00,5,57,solved,Faturamento,email,normal,nao,,Faturamento
+TKT-0328,Thiago Azevedo | Suporte Marketplace,Cliente Vale,2026-12-22T01:12-03:00,2026-12-22T01:27-03:00,2026-12-22T02:07-03:00,15,55,solved,Marketplace,web,normal,sim,bom,Marketplace
+TKT-0329,Thiago Azevedo | Suporte Marketplace,Cliente Horizonte,2026-10-16T06:33-03:00,,,,,open,Marketplace,chat,normal,nao,,Marketplace
+TKT-0330,Mariana Lopes | Suporte Marketplace,Cliente Horizonte,2026-12-02T22:59-03:00,2026-12-02T23:04-03:00,2026-12-03T00:46-03:00,5,107,solved,Marketplace,chat,normal,sim,ruim,Marketplace
+TKT-0331,Lucas Ferreira | Suporte Frontend,Cliente Aurora,2026-11-26T00:21-03:00,2026-11-26T00:27-03:00,2026-11-26T00:45-03:00,6,24,solved,Frontend,chat,normal,nao,,Frontend
+TKT-0332,Paula Ribeiro | Suporte Financeiro,Cliente Serra,2026-11-27T21:47-03:00,2026-11-27T21:51-03:00,,4,,pending,Financeiro,whatsapp,normal,nao,,Financeiro
+TKT-0333,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-10-28T07:39-03:00,2026-10-28T08:03-03:00,2026-10-28T09:57-03:00,24,138,solved,Permissões,whatsapp,urgente,sim,bom,Suporte Geral
+TKT-0334,Beatriz Costa | Suporte Frontend,Cliente Cedro,2026-12-19T07:10-03:00,2026-12-19T07:52-03:00,2026-12-19T09:40-03:00,42,150,solved,Frontend,chat,normal,nao,,Frontend
+TKT-0335,Lucas Ferreira | Suporte Frontend,Cliente Vale,2026-11-22T04:29-03:00,2026-11-22T04:47-03:00,2026-11-22T05:57-03:00,18,88,solved,Frontend,web,alta,sim,ruim,Frontend
+TKT-0336,Eduardo Freitas | Suporte Transportes,Cliente Aurora,2026-10-07T17:27-03:00,,,,,open,Transporte,email,alta,nao,,Transportes
+TKT-0337,Marcos Almeida | Suporte Faturamento,Cliente Cedro,2026-12-05T20:07-03:00,2026-12-05T20:13-03:00,,6,,pending,Faturamento,chat,normal,nao,,Faturamento
+TKT-0338,Paula Ribeiro | Suporte Financeiro,Cliente Cedro,2026-11-21T16:08-03:00,2026-11-21T16:27-03:00,2026-11-21T18:26-03:00,19,138,solved,Financeiro,chat,normal,nao,,Financeiro
+TKT-0339,Renata Vieira | Suporte Geral,Cliente Lago,2026-11-05T23:03-03:00,2026-11-05T23:07-03:00,,4,,pending,Acesso,email,alta,nao,,Suporte Geral
+TKT-0340,Mariana Lopes | Suporte Marketplace,Cliente Serra,2026-10-23T11:27-03:00,2026-10-23T11:28-03:00,2026-10-23T12:56-03:00,1,89,solved,Marketplace,web,normal,nao,,Marketplace
+TKT-0341,André Nascimento | Suporte Frontend,Cliente Cedro,2026-12-06T05:12-03:00,2026-12-06T05:14-03:00,2026-12-06T05:59-03:00,2,47,solved,Frontend,web,normal,sim,bom,Frontend
+TKT-0342,Larissa Mendes | Suporte Integração,Cliente Horizonte,2026-12-12T12:31-03:00,2026-12-12T12:35-03:00,,4,,pending,Integração,email,normal,nao,,Integração
+TKT-0343,Lucas Ferreira | Suporte Frontend,Cliente Serra,2026-10-23T09:43-03:00,2026-10-23T09:59-03:00,2026-10-23T10:46-03:00,16,63,solved,Frontend,web,normal,sim,bom,Frontend
+TKT-0344,Ana Carvalho | Suporte Geral,Cliente Vale,2026-10-24T09:37-03:00,2026-10-24T09:46-03:00,2026-10-24T10:49-03:00,9,72,solved,Permissões,web,normal,sim,bom,Suporte Geral
+TKT-0345,Juliana Martins | Suporte Financeiro,Cliente Cedro,2026-11-24T11:31-03:00,2026-11-24T11:47-03:00,2026-11-24T12:20-03:00,16,49,solved,Financeiro,email,normal,nao,,Financeiro
+TKT-0346,Gabriela Rocha | Suporte Integração,Cliente Lago,2026-11-01T23:16-03:00,2026-11-01T23:25-03:00,2026-11-02T01:16-03:00,9,120,solved,Integração,email,normal,sim,bom,Integração
+TKT-0347,Ana Carvalho | Suporte Geral,Cliente Horizonte,2026-10-29T18:38-03:00,2026-10-29T18:48-03:00,2026-10-29T19:48-03:00,10,70,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0348,Marcos Almeida | Suporte Faturamento,Cliente Lago,2026-11-01T09:25-03:00,2026-11-01T09:52-03:00,2026-11-01T11:35-03:00,27,130,solved,Faturamento,chat,normal,nao,,Faturamento
+TKT-0349,Gabriela Rocha | Suporte Integração,Cliente Aurora,2026-10-18T12:13-03:00,2026-10-18T13:43-03:00,,90,,pending,Integração,chat,normal,nao,,Integração
+TKT-0350,Renata Vieira | Suporte Geral,Cliente Serra,2026-11-13T08:25-03:00,2026-11-13T08:27-03:00,2026-11-13T09:32-03:00,2,67,solved,Permissões,web,normal,nao,,Suporte Geral
+TKT-0351,Bruno Teixeira | Suporte Financeiro,Cliente Cedro,2026-10-16T17:07-03:00,2026-10-16T17:51-03:00,2026-10-16T18:42-03:00,44,95,solved,Financeiro,web,alta,sim,bom,Financeiro
+TKT-0352,Felipe Cardoso | Suporte Marketplace,Cliente Lago,2026-12-03T11:15-03:00,2026-12-03T11:19-03:00,2026-12-03T12:37-03:00,4,82,solved,Marketplace,web,normal,nao,,Marketplace
+TKT-0353,Pedro Batista | Suporte Geral,Cliente Horizonte,2026-10-03T00:48-03:00,2026-10-03T01:44-03:00,2026-10-03T02:24-03:00,56,96,solved,Acesso,web,normal,nao,,Suporte Geral
+TKT-0354,Ana Carvalho | Suporte Geral,Cliente Serra,2026-10-03T04:14-03:00,2026-10-03T05:23-03:00,2026-10-03T06:33-03:00,69,139,solved,Acesso,chat,normal,sim,bom,Suporte Geral
+TKT-0355,Renata Vieira | Suporte Geral,Cliente Cedro,2026-11-28T14:29-03:00,2026-11-28T14:48-03:00,2026-11-28T15:09-03:00,19,40,solved,Relatórios,chat,normal,sim,ruim,Suporte Geral
+TKT-0356,Beatriz Costa | Suporte Frontend,Cliente Aurora,2026-12-22T21:53-03:00,2026-12-22T21:59-03:00,2026-12-22T23:44-03:00,6,111,solved,Frontend,email,normal,sim,bom,Frontend
+TKT-0357,Renata Vieira | Suporte Geral,Cliente Aurora,2026-10-24T01:36-03:00,2026-10-24T01:48-03:00,2026-10-24T02:04-03:00,12,28,solved,Permissões,chat,normal,nao,,Suporte Geral
+TKT-0358,Paula Ribeiro | Suporte Financeiro,Cliente Cedro,2026-10-20T06:42-03:00,2026-10-20T06:56-03:00,,14,,pending,Financeiro,web,normal,nao,,Financeiro
+TKT-0359,Eduardo Freitas | Suporte Transportes,Cliente Vale,2026-12-21T16:56-03:00,2026-12-21T17:06-03:00,,10,,pending,Transporte,whatsapp,normal,nao,,Transportes
+TKT-0360,André Nascimento | Suporte Frontend,Cliente Aurora,2026-12-17T09:48-03:00,2026-12-17T09:50-03:00,2026-12-17T11:19-03:00,2,91,solved,Frontend,chat,normal,sim,bom,Frontend
+TKT-0361,Lucas Ferreira | Suporte Frontend,Cliente Horizonte,2026-12-25T20:11-03:00,2026-12-25T20:13-03:00,2026-12-25T21:56-03:00,2,105,solved,Frontend,whatsapp,normal,nao,,Frontend
+TKT-0362,Ana Carvalho | Suporte Geral,Cliente Aurora,2026-12-02T02:15-03:00,,,,,open,Relatórios,email,normal,nao,,Suporte Geral
+TKT-0363,Larissa Mendes | Suporte Integração,Cliente Horizonte,2026-11-11T07:30-03:00,2026-11-11T07:53-03:00,2026-11-11T09:38-03:00,23,128,solved,Integração,web,normal,nao,,Integração
+TKT-0364,Camila Duarte | Suporte Faturamento,Cliente Serra,2026-10-20T02:18-03:00,2026-10-20T02:21-03:00,2026-10-20T03:24-03:00,3,66,solved,Faturamento,whatsapp,alta,nao,,Faturamento
+TKT-0365,Mariana Lopes | Suporte Marketplace,Cliente Vale,2026-12-05T05:11-03:00,2026-12-05T05:36-03:00,2026-12-05T07:05-03:00,25,114,solved,Marketplace,web,normal,nao,,Marketplace
+TKT-0366,Gabriela Rocha | Suporte Integração,Cliente Vale,2026-10-01T09:05-03:00,2026-10-01T09:20-03:00,2026-10-01T10:44-03:00,15,99,solved,Integração,web,normal,sim,ruim,Integração
+TKT-0367,Gabriela Rocha | Suporte Integração,Cliente Serra,2026-11-23T16:45-03:00,2026-11-23T16:53-03:00,2026-11-23T17:58-03:00,8,73,solved,Integração,whatsapp,alta,nao,,Integração
+TKT-0368,Bruno Teixeira | Suporte Financeiro,Cliente Aurora,2026-11-30T05:16-03:00,2026-11-30T06:39-03:00,2026-11-30T07:47-03:00,83,151,solved,Financeiro,chat,normal,sim,bom,Financeiro
+TKT-0369,Rafael Moreira | Suporte Faturamento,Cliente Horizonte,2026-10-28T06:01-03:00,2026-10-28T06:10-03:00,2026-10-28T07:45-03:00,9,104,solved,Faturamento,chat,normal,nao,,Faturamento
+TKT-0370,Renata Vieira | Suporte Geral,Cliente Vale,2026-10-12T22:43-03:00,2026-10-12T22:48-03:00,,5,,pending,Acesso,email,alta,nao,,Suporte Geral
+TKT-0371,Carolina Melo | Suporte Transportes,Cliente Serra,2026-12-19T17:12-03:00,2026-12-19T17:26-03:00,2026-12-19T19:08-03:00,14,116,solved,Transporte,chat,normal,nao,,Transportes
+TKT-0372,Renata Vieira | Suporte Geral,Cliente Vale,2026-11-03T17:25-03:00,2026-11-03T18:08-03:00,2026-11-03T19:53-03:00,43,148,solved,Permissões,email,normal,sim,bom,Suporte Geral
+TKT-0373,Carolina Melo | Suporte Transportes,Cliente Cedro,2026-11-16T08:02-03:00,2026-11-16T08:04-03:00,2026-11-16T09:01-03:00,2,59,solved,Transporte,web,normal,nao,,Transportes
+TKT-0374,Renata Vieira | Suporte Geral,Cliente Aurora,2026-12-19T00:23-03:00,2026-12-19T01:26-03:00,2026-12-19T02:40-03:00,63,137,solved,Permissões,chat,alta,sim,bom,Suporte Geral
+TKT-0375,Rafael Moreira | Suporte Faturamento,Cliente Lago,2026-11-07T10:19-03:00,2026-11-07T10:24-03:00,2026-11-07T11:49-03:00,5,90,solved,Faturamento,web,normal,sim,bom,Faturamento
+TKT-0376,Ana Carvalho | Suporte Geral,Cliente Lago,2026-11-18T14:38-03:00,2026-11-18T15:02-03:00,2026-11-18T16:24-03:00,24,106,solved,Permissões,whatsapp,normal,sim,bom,Suporte Geral
+TKT-0377,Carolina Melo | Suporte Transportes,Cliente Serra,2026-10-29T14:08-03:00,2026-10-29T14:12-03:00,2026-10-29T15:40-03:00,4,92,solved,Transporte,whatsapp,normal,sim,bom,Transportes
+TKT-0378,Thiago Azevedo | Suporte Marketplace,Cliente Lago,2026-12-14T14:50-03:00,2026-12-14T14:58-03:00,2026-12-14T15:43-03:00,8,53,solved,Marketplace,web,normal,nao,,Marketplace
+TKT-0379,Pedro Batista | Suporte Geral,Cliente Cedro,2026-10-20T12:29-03:00,,,,,open,Permissões,web,alta,nao,,Suporte Geral
+TKT-0380,Carolina Melo | Suporte Transportes,Cliente Vale,2026-11-19T10:34-03:00,2026-11-19T10:53-03:00,2026-11-19T11:46-03:00,19,72,solved,Transporte,whatsapp,alta,sim,ruim,Transportes
+TKT-0381,André Nascimento | Suporte Frontend,Cliente Aurora,2026-11-14T00:03-03:00,2026-11-14T00:04-03:00,2026-11-14T00:58-03:00,1,55,solved,Frontend,whatsapp,normal,sim,ruim,Frontend
+TKT-0382,Vinícius Ramos | Suporte Transportes,Cliente Serra,2026-10-22T05:51-03:00,2026-10-22T06:16-03:00,2026-10-22T07:51-03:00,25,120,solved,Transporte,email,normal,nao,,Transportes
+TKT-0383,Rafael Moreira | Suporte Faturamento,Cliente Horizonte,2026-11-30T14:37-03:00,,,,,open,Faturamento,chat,normal,nao,,Faturamento
+TKT-0384,André Nascimento | Suporte Frontend,Cliente Horizonte,2026-11-18T15:02-03:00,2026-11-18T15:22-03:00,2026-11-18T16:42-03:00,20,100,solved,Frontend,chat,alta,sim,bom,Frontend
+TKT-0385,Renata Vieira | Suporte Geral,Cliente Aurora,2026-10-07T23:08-03:00,2026-10-07T23:26-03:00,2026-10-07T23:56-03:00,18,48,solved,Acesso,chat,normal,sim,bom,Suporte Geral
+TKT-0386,Lucas Ferreira | Suporte Frontend,Cliente Vale,2026-10-28T23:06-03:00,2026-10-28T23:17-03:00,2026-10-29T00:46-03:00,11,100,solved,Frontend,whatsapp,normal,nao,,Frontend
+TKT-0387,Juliana Martins | Suporte Financeiro,Cliente Cedro,2026-10-23T15:38-03:00,2026-10-23T15:53-03:00,2026-10-23T17:29-03:00,15,111,solved,Financeiro,whatsapp,normal,sim,bom,Financeiro
+TKT-0388,Carolina Melo | Suporte Transportes,Cliente Horizonte,2026-11-12T19:17-03:00,2026-11-12T19:18-03:00,2026-11-12T20:15-03:00,1,58,solved,Transporte,chat,alta,nao,,Transportes
+TKT-0389,Rafael Moreira | Suporte Faturamento,Cliente Horizonte,2026-10-24T00:26-03:00,2026-10-24T00:33-03:00,2026-10-24T01:06-03:00,7,40,solved,Faturamento,web,normal,nao,,Faturamento
+TKT-0390,Pedro Batista | Suporte Geral,Cliente Lago,2026-11-29T05:05-03:00,2026-11-29T05:14-03:00,,9,,pending,Permissões,web,normal,nao,,Suporte Geral
+TKT-0391,Paula Ribeiro | Suporte Financeiro,Cliente Horizonte,2026-10-08T21:39-03:00,2026-10-08T21:59-03:00,2026-10-08T22:33-03:00,20,54,solved,Financeiro,web,normal,nao,,Financeiro
+TKT-0392,Ana Carvalho | Suporte Geral,Cliente Vale,2026-12-09T23:08-03:00,2026-12-09T23:26-03:00,2026-12-10T00:32-03:00,18,84,solved,Acesso,whatsapp,normal,sim,bom,Suporte Geral
+TKT-0393,Vinícius Ramos | Suporte Transportes,Cliente Lago,2026-12-07T20:33-03:00,2026-12-07T21:10-03:00,2026-12-07T21:52-03:00,37,79,solved,Transporte,web,normal,sim,bom,Transportes
+TKT-0394,Marcos Almeida | Suporte Faturamento,Cliente Aurora,2026-10-07T03:49-03:00,2026-10-07T03:52-03:00,,3,,pending,Faturamento,email,alta,nao,,Faturamento
+TKT-0395,Renata Vieira | Suporte Geral,Cliente Cedro,2026-11-10T02:39-03:00,2026-11-10T02:43-03:00,2026-11-10T03:14-03:00,4,35,solved,Acesso,web,alta,nao,,Suporte Geral
+TKT-0396,Beatriz Costa | Suporte Frontend,Cliente Cedro,2026-12-16T03:34-03:00,2026-12-16T03:48-03:00,2026-12-16T05:34-03:00,14,120,solved,Frontend,chat,alta,sim,bom,Frontend
+TKT-0397,Thiago Azevedo | Suporte Marketplace,Cliente Serra,2026-10-25T01:57-03:00,2026-10-25T02:12-03:00,2026-10-25T02:27-03:00,15,30,solved,Marketplace,whatsapp,alta,nao,,Marketplace
+TKT-0398,Pedro Batista | Suporte Geral,Cliente Cedro,2026-10-06T09:37-03:00,2026-10-06T09:52-03:00,2026-10-06T11:32-03:00,15,115,solved,Acesso,whatsapp,normal,sim,bom,Suporte Geral
+TKT-0399,Thiago Azevedo | Suporte Marketplace,Cliente Horizonte,2026-10-10T10:24-03:00,2026-10-10T11:03-03:00,2026-10-10T12:40-03:00,39,136,solved,Marketplace,chat,urgente,sim,bom,Marketplace
+TKT-0400,Eduardo Freitas | Suporte Transportes,Cliente Serra,2026-10-03T02:44-03:00,2026-10-03T04:10-03:00,,86,,pending,Transporte,whatsapp,normal,nao,,Transportes
+TKT-0401,Renata Vieira | Suporte Geral,Cliente Lago,2026-10-02T18:42-03:00,2026-10-02T18:48-03:00,2026-10-02T19:33-03:00,6,51,solved,Acesso,chat,alta,nao,,Suporte Geral
+TKT-0402,Carolina Melo | Suporte Transportes,Cliente Lago,2026-11-23T04:18-03:00,2026-11-23T04:41-03:00,2026-11-23T05:44-03:00,23,86,solved,Transporte,web,normal,nao,,Transportes
+TKT-0403,Diego Pereira | Suporte Integração,Cliente Aurora,2026-12-18T02:48-03:00,2026-12-18T02:54-03:00,2026-12-18T03:57-03:00,6,69,solved,Integração,email,normal,nao,,Integração
+TKT-0404,Paula Ribeiro | Suporte Financeiro,Cliente Lago,2026-12-11T15:54-03:00,2026-12-11T16:16-03:00,2026-12-11T17:43-03:00,22,109,solved,Financeiro,email,alta,sim,bom,Financeiro
+TKT-0405,Bruno Teixeira | Suporte Financeiro,Cliente Aurora,2026-12-09T07:05-03:00,2026-12-09T07:06-03:00,2026-12-09T08:45-03:00,1,100,solved,Financeiro,chat,normal,nao,,Financeiro
+TKT-0406,Camila Duarte | Suporte Faturamento,Cliente Horizonte,2026-10-26T16:58-03:00,2026-10-26T16:59-03:00,2026-10-26T17:23-03:00,1,25,solved,Faturamento,web,normal,nao,,Faturamento
+TKT-0407,Rafael Moreira | Suporte Faturamento,Cliente Vale,2026-12-05T14:41-03:00,2026-12-05T14:44-03:00,2026-12-05T16:06-03:00,3,85,solved,Faturamento,email,normal,sim,bom,Faturamento
+TKT-0408,Pedro Batista | Suporte Geral,Cliente Serra,2026-10-18T07:57-03:00,2026-10-18T08:03-03:00,2026-10-18T09:37-03:00,6,100,solved,Acesso,chat,normal,sim,bom,Suporte Geral
+TKT-0409,Lucas Ferreira | Suporte Frontend,Cliente Horizonte,2026-10-26T16:11-03:00,2026-10-26T16:30-03:00,2026-10-26T17:13-03:00,19,62,solved,Frontend,chat,normal,sim,ruim,Frontend
+TKT-0410,Camila Duarte | Suporte Faturamento,Cliente Horizonte,2026-11-02T04:58-03:00,2026-11-02T05:11-03:00,2026-11-02T05:56-03:00,13,58,solved,Faturamento,chat,alta,sim,bom,Faturamento
+TKT-0411,Camila Duarte | Suporte Faturamento,Cliente Aurora,2026-11-19T21:02-03:00,2026-11-19T21:07-03:00,2026-11-19T22:15-03:00,5,73,solved,Faturamento,chat,normal,nao,,Faturamento
+TKT-0412,André Nascimento | Suporte Frontend,Cliente Vale,2026-10-21T01:46-03:00,2026-10-21T01:56-03:00,2026-10-21T03:35-03:00,10,109,solved,Frontend,chat,alta,nao,,Frontend
+TKT-0413,Pedro Batista | Suporte Geral,Cliente Aurora,2026-12-12T18:03-03:00,,,,,open,Acesso,whatsapp,normal,nao,,Suporte Geral
+TKT-0414,Camila Duarte | Suporte Faturamento,Cliente Cedro,2026-10-13T05:50-03:00,2026-10-13T05:59-03:00,2026-10-13T06:43-03:00,9,53,solved,Faturamento,whatsapp,normal,sim,bom,Faturamento
+TKT-0415,Marcos Almeida | Suporte Faturamento,Cliente Aurora,2026-11-29T23:57-03:00,2026-11-30T00:00-03:00,2026-11-30T01:29-03:00,3,92,solved,Faturamento,email,normal,nao,,Faturamento
+TKT-0416,Pedro Batista | Suporte Geral,Cliente Horizonte,2026-10-23T19:08-03:00,,,,,open,Permissões,email,normal,nao,,Suporte Geral
+TKT-0417,Bruno Teixeira | Suporte Financeiro,Cliente Lago,2026-11-04T21:42-03:00,2026-11-04T21:54-03:00,2026-11-04T23:33-03:00,12,111,solved,Financeiro,whatsapp,normal,nao,,Financeiro
+TKT-0418,Vinícius Ramos | Suporte Transportes,Cliente Lago,2026-11-14T12:28-03:00,2026-11-14T12:50-03:00,2026-11-14T14:40-03:00,22,132,solved,Transporte,whatsapp,normal,nao,,Transportes
+TKT-0419,Rafael Moreira | Suporte Faturamento,Cliente Aurora,2026-12-12T08:21-03:00,2026-12-12T08:33-03:00,2026-12-12T09:13-03:00,12,52,solved,Faturamento,web,normal,nao,,Faturamento
+TKT-0420,Eduardo Freitas | Suporte Transportes,Cliente Horizonte,2026-10-14T17:49-03:00,2026-10-14T17:53-03:00,2026-10-14T19:27-03:00,4,98,solved,Transporte,whatsapp,alta,nao,,Transportes
