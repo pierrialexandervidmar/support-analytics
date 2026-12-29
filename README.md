@@ -14,3 +14,18 @@ autenticação e processos internos.
 
 O projeto utiliza dados fictícios e foi desenvolvido de forma independente
 para fins de estudo, demonstração técnica e portfólio profissional.
+
+
+## Tecnologias utilizadas
+
+| Tecnologia | Finalidade |
+|---|---|
+| Python 3.12 | Linguagem principal |
+| Streamlit | Interface e dashboard |
+| Pandas | Tratamento e análise de dados |
+| NumPy | Cálculos numéricos |
+| Plotly | Gráficos interativos |
+| uv | Gerenciamento de dependências |
+| Pytest | Testes automatizados |
+| pytest-cov | Cobertura de testes |
+| Ruff | Análise e formatação de código |
